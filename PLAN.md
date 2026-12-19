@@ -21,6 +21,7 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
 | 3. Menú móvil, carrusel y tabs | `ia/menu-movil-y-tabs` | ✅ |
 | 4. Carrito, modales y formularios | `ia/carrito-y-formularios` | ✅ |
 | 5. Accesibilidad y validación W3C | `ia/accesibilidad-w3c` | ✅ |
+| 5b. Pulido visual (petición de la alumna) | `ia/diseno-elegante` | ✅ |
 | 6. Revisión manual, comparación y publicación | `manual/revision-y-comparacion` → `main` | ⬜ |
 
 ---
@@ -82,6 +83,16 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
 - ✅ Consola sin errores en las 5 páginas.
 - ✅ Navegación completa con teclado y lector de pantalla.
 - ✅ Comprobar que más del 80 % de las medidas son relativas.
+
+## Fase 5b · Pulido visual — `ia/diseno-elegante`
+Petición de la alumna: «El vídeo queda como tembloroso, las imágenes no se ven centradas. Quiero
+que la página se vea elegante, sofisticada, que den ganas de comprar, sin perder el estilo del Figma».
+- ✅ Vídeo nuevo con fundidos y sin zoom (el zoom de ffmpeg producía el temblor).
+- ✅ Imágenes de producto en formato 4:5, centradas, con zoom suave al pasar el ratón.
+- ✅ Tarjetas con esquinas redondeadas y sombras suaves; «Comprar» destacado en añil.
+- ✅ Franja de ventajas, subtítulos y remate de «cadeneta» bajo los títulos; etiqueta «Nuevo».
+- ✅ Corregido el desbordamiento horizontal en móvil (el carrusel ensanchaba la página).
+- ✅ W3C 0 errores, axe 0 incumplimientos, consola limpia.
 
 ## Fase 6 · Revisión manual y publicación — `manual/revision-y-comparacion`
 - ⬜ Correcciones manuales de la alumna (registrarlas con `fix:`).
@@ -184,3 +195,4 @@ En el Figma aparece «Valor: $» sin cifra. ✅ Decisión: precios de ejemplo pr
 | 2026-12-19 | `ia/menu-movil-y-tabs` | Claude (Interacción) | Menú hamburguesa con aria-expanded, buscador desplegable, carrusel, tabs con flechas de teclado, búsqueda ?q= y pausa de vídeo. Probado en Chrome sin errores de consola. |
 | 2026-12-19 | `ia/carrito-y-formularios` | Claude (Interacción) | Carrito lateral con contador, total y localStorage, modal de seguimiento, validación de formularios con mensajes en el DOM y vistas de cuenta. La revisión detectó 2 fallos de la IA (role=dialog en <aside> y foco que no entraba en el carrito), corregidos en la misma rama. |
 | 2026-12-19 | `ia/accesibilidad-w3c` | Claude (Revisor de accesibilidad) | W3C HTML/CSS 0 errores, axe-core 0 incumplimientos, 97,6 % de medidas relativas, nombres accesibles WCAG 2.5.3 y foco visible. |
+| 2026-12-19 | `ia/diseno-elegante` | Jeidy + Claude (Maquetador) | Jeidy pide un diseño más elegante, vídeo sin temblor e imágenes centradas. La IA rehace el vídeo y pule tarjetas, carrusel y portada; detecta y corrige un desbordamiento horizontal en móvil. |

@@ -40,6 +40,8 @@
   --color-error: #D00000;
   --color-success: #1C6B3A;
   --color-shadow: rgba(31, 27, 46, 0.45);
+  --color-soft-shadow: rgba(31, 27, 46, 0.14);
+  --color-blush: #FFF4F4;
   --color-backdrop: rgba(31, 27, 46, 0.55);
 
   /* Tipografía */
@@ -69,10 +71,13 @@
   --radius-l: 1.75rem;
   --shadow-pill: 0.2rem 0.25rem 0 var(--color-shadow);
   --shadow-box: 0.3rem 0.3rem 0 var(--color-shadow);
+  --shadow-soft: 0 0.75rem 2rem var(--color-soft-shadow);
+  --shadow-lift: 0 1.25rem 2.5rem var(--color-soft-shadow);
   --focus-ring: 0.2rem solid var(--color-pill);
 
   /* Movimiento */
   --duration: 0.25s;
+  --duration-slow: 0.6s;
   --ease: ease-in-out;
 
   /* Capas (z-index máximo 100) */
@@ -182,6 +187,7 @@ h4 {
   transform: translateY(0);
 }
 
+.visually-hidden,
 .search__label {
   position: absolute;
   width: 1px;
@@ -192,10 +198,29 @@ h4 {
 }
 
 .section-title {
-  margin: 0 0 var(--space-l);
+  margin: 0 0 var(--space-m);
   font-size: var(--fs-xl);
+  letter-spacing: 0.08em;
   text-align: center;
   text-transform: uppercase;
+}
+
+/* Remate decorativo: una «cadeneta» de puntos rosa y azul bajo los títulos */
+.section-title::after {
+  content: "";
+  display: block;
+  width: 7rem;
+  height: 0.5rem;
+  margin: var(--space-s) auto 0;
+  background: radial-gradient(circle, var(--color-pink) 0.18rem, transparent 0.2rem) 0 0 / 1rem 0.5rem repeat-x,
+    radial-gradient(circle, var(--color-band) 0.18rem, transparent 0.2rem) 0.5rem 0 / 1rem 0.5rem repeat-x;
+}
+
+.section-subtitle {
+  max-width: 50ch;
+  margin: 0 auto var(--space-xl);
+  color: var(--color-text);
+  text-align: center;
 }
 
 /* ==========================================================================
@@ -204,7 +229,7 @@ h4 {
 
 .main {
   display: grid;
-  gap: var(--space-xl);
+  gap: var(--space-xxl);
   padding: 0 0 var(--space-xl);
 }
 
@@ -212,6 +237,11 @@ h4 {
 .contact {
   width: min(100% - 2rem, var(--container));
   margin: 0 auto;
+}
+
+/* Evita que el carrusel ensanche la página en móvil (min-width automático de Grid) */
+.main > * {
+  min-width: 0;
 }
 
 /* ==========================================================================
@@ -249,6 +279,18 @@ h4 {
 .pill--light {
   background: var(--color-band);
   color: var(--color-text);
+}
+
+.pill--outline {
+  border-color: var(--color-white);
+  background: transparent;
+  color: var(--color-white);
+  box-shadow: none;
+}
+
+.pill--outline:hover {
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: none;
 }
 
 .pill--pink,
@@ -488,7 +530,8 @@ h4 {
 .main > .hero {
   position: relative;
   display: grid;
-  width: min(100%, 87.5rem);
+  width: min(100% - 2rem, 87.5rem);
+  border-radius: 0 0 var(--radius-l) var(--radius-l);
   min-height: clamp(22rem, 60vh, 38rem);
   overflow: hidden;
   background: var(--color-text);
@@ -508,20 +551,69 @@ h4 {
   align-content: center;
   justify-items: center;
   gap: var(--space-m);
-  padding: var(--space-xl) var(--space-m);
-  background: linear-gradient(rgba(31, 27, 46, 0.35), rgba(31, 27, 46, 0.65));
+  padding: var(--space-xxl) var(--space-m);
+  background: radial-gradient(ellipse at center, rgba(31, 27, 46, 0.55), rgba(31, 27, 46, 0.25) 70%);
   color: var(--color-white);
   text-align: center;
 }
 
+.hero__eyebrow {
+  font-family: var(--font-display);
+  font-size: var(--fs-m);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
 .hero__title {
-  max-width: 20ch;
+  max-width: 18ch;
   font-size: var(--fs-xxl);
+  text-shadow: 0 0.15rem 1rem rgba(31, 27, 46, 0.5);
 }
 
 .hero__text {
-  max-width: 40ch;
+  max-width: 42ch;
   font-size: var(--fs-m);
+  text-shadow: 0 0.1rem 0.5rem rgba(31, 27, 46, 0.6);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-m);
+  margin: var(--space-s) 0 0;
+}
+
+/* --- Franja de ventajas --- */
+.benefits__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: var(--space-m);
+  padding: var(--space-l);
+  border-radius: var(--radius-l);
+  background: var(--color-blush);
+}
+
+.benefits__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-s);
+  font-family: var(--font-display);
+  font-size: var(--fs-m);
+  text-align: center;
+}
+
+.benefits__icon {
+  display: inline-grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: var(--color-pink);
+  color: var(--color-pill);
+  font-family: var(--font-body);
+  font-size: var(--fs-s);
 }
 
 .hero__pause {
@@ -546,6 +638,7 @@ h4 {
   width: 100%;
   height: clamp(10rem, 30vw, 22rem);
   object-fit: cover;
+  border-radius: 0 0 var(--radius-l) var(--radius-l);
 }
 
 .banner__title {
@@ -557,47 +650,78 @@ h4 {
 /* --- 6.3 Tarjeta de producto --- */
 .product-card {
   display: grid;
-  gap: var(--space-m);
-  justify-items: center;
+  grid-template-rows: auto 1fr;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-l);
+  background: var(--color-white);
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--duration) var(--ease), box-shadow var(--duration) var(--ease);
+}
+
+.product-card:hover {
+  transform: translateY(-0.3rem);
+  box-shadow: var(--shadow-lift);
 }
 
 .product-card__label {
   display: grid;
+  justify-items: center;
   gap: var(--space-xs);
-  width: min(100%, 18rem);
-  padding: var(--space-s) var(--space-s) var(--space-s);
+  padding: var(--space-m) var(--space-m) var(--space-l);
   background: var(--color-pink);
   text-align: center;
 }
 
+.product-card__badge {
+  padding: 0 var(--space-s);
+  border-radius: var(--radius-pill);
+  background: var(--color-white);
+  color: var(--color-pill);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
 .product-card__title {
-  font-size: var(--fs-m);
+  font-size: var(--fs-l);
 }
 
 .product-card__price {
-  font-family: var(--font-display);
-  font-size: var(--fs-m);
+  margin: 0 0 var(--space-s);
+  font-size: var(--fs-s);
+  font-weight: 700;
+  letter-spacing: 0.03em;
 }
 
 .product-card__actions {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: var(--space-s);
+  width: 100%;
 }
 
 .product-card__button {
   min-height: 2.5rem;
-  padding: var(--space-xs) var(--space-m);
+  padding: var(--space-xs) var(--space-s);
 }
 
 .product-card__media {
-  width: 100%;
+  overflow: hidden;
 }
 
 .product-card__media-img {
   width: 100%;
-  aspect-ratio: 3 / 2;
+  height: 100%;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
+  object-position: center;
+  transition: transform var(--duration-slow) var(--ease);
+}
+
+.product-card:hover .product-card__media-img {
+  transform: scale(1.05);
 }
 
 /* --- 6.4 Carrusel de novedades (scroll-snap) --- */
@@ -607,20 +731,25 @@ h4 {
 
 .carousel {
   position: relative;
-  padding: var(--space-xl) 0;
+  padding: var(--space-xl) var(--space-m);
   background: var(--color-band);
 }
 
 .carousel__track {
+  --carousel-gap: var(--space-l);
   display: grid;
   grid-auto-flow: column;
-  grid-auto-columns: 85%;
-  gap: var(--space-l);
-  padding: 0 var(--space-m) var(--space-m);
+  grid-auto-columns: 82%;
+  gap: var(--carousel-gap);
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: var(--space-s) var(--space-xs) var(--space-l);
   overflow-x: auto;
   overscroll-behavior-x: contain;
   scroll-snap-type: x mandatory;
-  scroll-padding: 0 var(--space-m);
+  scroll-padding: 0 var(--space-xs);
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-pill) transparent;
 }
 
 .carousel__item {
@@ -629,7 +758,7 @@ h4 {
 
 .carousel__control {
   position: absolute;
-  inset: 45% auto auto var(--space-s);
+  inset: 50% auto auto var(--space-s);
   z-index: 2;
   display: none;
   place-items: center;
@@ -645,7 +774,7 @@ h4 {
 }
 
 .carousel__control--next {
-  inset: 45% var(--space-s) auto auto;
+  inset: 50% var(--space-s) auto auto;
 }
 
 /* --- 6.5 Sobre nosotros --- */
@@ -655,9 +784,11 @@ h4 {
 }
 
 .about__card {
-  padding: var(--space-l);
-  border-radius: var(--radius-m);
-  background: var(--color-header);
+  padding: var(--space-xl) var(--space-l);
+  border-radius: var(--radius-l);
+  background: var(--color-blush);
+  box-shadow: var(--shadow-soft);
+  text-align: center;
 }
 
 .about__heading {
@@ -710,9 +841,14 @@ h4 {
 .catalog__grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
-  gap: var(--space-l);
-  padding: var(--space-l) var(--space-m);
+  gap: var(--space-xl) var(--space-l);
+  padding: var(--space-xl) var(--space-l);
+  border-radius: var(--radius-l);
   background: var(--color-band);
+}
+
+.catalog__title {
+  letter-spacing: 0.06em;
 }
 
 /* --- 6.8 Pedidos --- */
@@ -731,6 +867,8 @@ h4 {
 .order-card {
   display: grid;
   justify-items: center;
+  width: min(100%, 20rem);
+  margin: 0 auto;
 }
 
 .order-card__media {
@@ -739,9 +877,10 @@ h4 {
 
 .order-card__media-img {
   width: 100%;
-  aspect-ratio: 2 / 3;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
   border-radius: var(--radius-l);
+  box-shadow: var(--shadow-soft);
 }
 
 .order-card__label {
@@ -1297,9 +1436,12 @@ h4 {
     text-align: left;
   }
 
+  .carousel {
+    padding: var(--space-xl) var(--space-xxl);
+  }
+
   .carousel__track {
-    grid-auto-columns: calc((100% - var(--space-l)) / 2);
-    padding: 0 var(--space-xl) var(--space-m);
+    grid-auto-columns: calc((100% - var(--carousel-gap)) / 2);
   }
 
   .about__grid {
@@ -1389,8 +1531,7 @@ h4 {
   }
 
   .carousel__track {
-    grid-auto-columns: calc((100% - var(--space-l) * 2) / 3);
-    padding: 0 var(--space-xxl) var(--space-m);
+    grid-auto-columns: calc((100% - var(--carousel-gap) * 2) / 3);
   }
 
   .contact {

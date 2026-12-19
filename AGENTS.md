@@ -105,4 +105,5 @@ La **alumna** revisa, adapta y decide el resultado final de cada rama antes del 
 | `ia/maquetacion-paginas` | Maquetador | Claude (Claude Code) | Contenido de las páginas, catálogo en Grid, carrusel con scroll-snap, formularios y responsive. | ⬜ Pendiente |
 | `ia/menu-movil-y-tabs` | Interacción | Claude (Claude Code) | Menú hamburguesa, buscador desplegable, carrusel, tabs accesibles, búsqueda y pausa de vídeo. | ⬜ Pendiente |
 | `ia/carrito-y-formularios` | Interacción | Claude (Claude Code) | Carrito con localStorage, modal de seguimiento, validación de formularios y vistas de cuenta. | ⬜ Pendiente |
+| `ia/diseno-elegante` | Maquetador | Claude (Claude Code) | Vídeo nuevo sin zoom, tarjetas con imagen 4:5 centrada, sombras suaves, franja de ventajas, subtítulos, etiqueta «Nuevo», corrección del desbordamiento en móvil. | ⬜ Pendiente |
 | `ia/accesibilidad-w3c` | Revisor de accesibilidad | Claude (Claude Code) + W3C + axe-core | Validación completa, nombres accesibles (WCAG 2.5.3), foco visible y header que no tapa el foco. | ⬜ Pendiente |
