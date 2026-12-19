@@ -131,6 +131,7 @@ Paleta: rosa `#FFD8D8`, azul `#8EC5FF`, añil `#372AAC`, rosa etiqueta `#FAB1D9`
 | Pulido visual (petición propia tras revisar la primera versión) | Vídeo con fundidos sin zoom, tarjetas 4:5 centradas con sombras suaves, franja de ventajas, subtítulos, etiqueta «Nuevo». | El primer vídeo «temblaba» por el zoom de ffmpeg; las fotos horizontales recortaban los productos; el carrusel ensanchaba la página en móvil. | _Completar_ | `ia/diseno-elegante` |
 | NOVEDADES como en el Figma (petición propia) | Cuadrícula de dos filas de tres en lugar del carrusel deslizable que había propuesto la IA. | La IA había cambiado el diseño del Figma (dos filas) por un carrusel sin que se lo pidiera. | _Completar_ | `ia/novedades-cuadricula` |
 | Botones de la portada (petición propia) | La IA había añadido un segundo botón «Novedades» que solo bajaba dentro de la misma página. | — | Se deja un único botón, «Ver la tienda». | `ia/portada-un-boton` |
+| Botón Ubicación del header (decisión propia) | — | — | Se quita porque llevaba a la misma página que Servicio; el mapa se mantiene en Servicio. | `ia/header-sin-ubicacion` |
 | Textos de la web | Textos de ejemplo de todas las páginas. | — | _Completar_ | — |
 
 > El historial de Git lo demuestra: los commits `ia:` son de la IA y los `fix:` serán tus

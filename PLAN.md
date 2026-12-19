@@ -142,6 +142,7 @@ Capturas exportadas en `docs/figma/` (`home.jpg`, `shop.jpg`, `orders.jpg`, `ser
 | Tienda | 3 secciones fijas | Tabs Todos/Bolsos/Blusas/Accesorios | Tabs que filtran esas 3 secciones. |
 | Minibolso gato y Bolso Halloween | En «Blusas» | — | Se mueven a «Bolsos». |
 | Tipografía | No identificable en el PDF | — | **Pompiere** (OFL), alojada en `fonts/pompiere-regular.woff2`. |
+| Botón Ubicación del header | Ubicación, Servicio y Usuario | Enlace/botón Ubicación | Se quita Ubicación (duplicaba Servicio); el mapa sigue en `service.html`. |
 | Precios | «Valor: $» sin cifra | — | Precios de ejemplo propuestos por la IA (marcados en el README). |
 
 ## Inventario de contenido
@@ -206,3 +207,4 @@ En el Figma aparece «Valor: $» sin cifra. ✅ Decisión: precios de ejemplo pr
 | 2026-12-19 | `ia/diseno-elegante` | Jeidy + Claude (Maquetador) | Jeidy pide un diseño más elegante, vídeo sin temblor e imágenes centradas. La IA rehace el vídeo y pule tarjetas, carrusel y portada; detecta y corrige un desbordamiento horizontal en móvil. |
 | 2026-12-19 | `ia/novedades-cuadricula` | Jeidy + Claude (Maquetador) | Jeidy detecta que la IA cambió NOVEDADES (dos filas en el Figma) por un carrusel. Se vuelve a la cuadrícula del Figma. |
 | 2026-12-19 | `ia/portada-un-boton` | Jeidy + Claude (Maquetador) | Jeidy señala que el botón «Novedades» de la portada solo bajaba dentro de la misma página. Se deja un único botón, «Ver la tienda». |
+| 2026-12-19 | `ia/header-sin-ubicacion` | Jeidy + Claude (Maquetador) | Jeidy decide quitar el botón Ubicación del header porque llevaba a la misma página que Servicio. El mapa sigue en Servicio. |
