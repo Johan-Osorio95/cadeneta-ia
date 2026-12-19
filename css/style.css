@@ -724,57 +724,22 @@ h4 {
   transform: scale(1.05);
 }
 
-/* --- 6.4 Carrusel de novedades (scroll-snap) --- */
+/* --- 6.4 Novedades: dos filas de tres, como en el Figma --- */
 .main > .news {
   width: 100%;
 }
 
-.carousel {
-  position: relative;
+.news__band {
   padding: var(--space-xl) var(--space-m);
   background: var(--color-band);
 }
 
-.carousel__track {
-  --carousel-gap: var(--space-l);
+.news__grid {
   display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: 82%;
-  gap: var(--carousel-gap);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  gap: var(--space-xl) var(--space-l);
   max-width: var(--container);
   margin: 0 auto;
-  padding: var(--space-s) var(--space-xs) var(--space-l);
-  overflow-x: auto;
-  overscroll-behavior-x: contain;
-  scroll-snap-type: x mandatory;
-  scroll-padding: 0 var(--space-xs);
-  scrollbar-width: thin;
-  scrollbar-color: var(--color-pill) transparent;
-}
-
-.carousel__item {
-  scroll-snap-align: start;
-}
-
-.carousel__control {
-  position: absolute;
-  inset: 50% auto auto var(--space-s);
-  z-index: 2;
-  display: none;
-  place-items: center;
-  width: 3rem;
-  height: 3rem;
-  border: 0.0625rem solid var(--color-text);
-  border-radius: 50%;
-  background: var(--color-pill);
-  color: var(--color-white);
-  box-shadow: var(--shadow-pill);
-  font-size: var(--fs-l);
-  line-height: 1;
-}
-
-.carousel__control--next {
-  inset: 50% var(--space-s) auto auto;
 }
 
 /* --- 6.5 Sobre nosotros --- */
@@ -803,12 +768,20 @@ h4 {
   text-align: center;
 }
 
+/* En móvil las pestañas forman una fila que se desliza con scroll-snap */
 .tabs {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
   gap: var(--space-s);
   margin: 0 0 var(--space-m);
+  padding: var(--space-xs) var(--space-xs) var(--space-s);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.tabs__tab {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
 }
 
 .tabs__tab {
@@ -1436,12 +1409,8 @@ h4 {
     text-align: left;
   }
 
-  .carousel {
+  .news__band {
     padding: var(--space-xl) var(--space-xxl);
-  }
-
-  .carousel__track {
-    grid-auto-columns: calc((100% - var(--carousel-gap)) / 2);
   }
 
   .about__grid {
@@ -1456,9 +1425,12 @@ h4 {
     padding: var(--space-xl) var(--space-xxl);
   }
 
-  .carousel__control {
-    display: grid;
+  .tabs {
+    flex-wrap: wrap;
+    justify-content: center;
+    overflow-x: visible;
   }
+
 }
 
 /* --- Escritorio (≥ 64em / 1024 px) --- */
@@ -1530,8 +1502,8 @@ h4 {
     display: block;
   }
 
-  .carousel__track {
-    grid-auto-columns: calc((100% - var(--carousel-gap) * 2) / 3);
+  .news__grid {
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .contact {

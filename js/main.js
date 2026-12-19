@@ -13,10 +13,6 @@ const searchInput = document.querySelector(".search__input");
 const heroVideo = document.querySelector(".hero__video");
 const heroPauseButton = document.querySelector(".hero__pause");
 
-const carouselTrack = document.querySelector(".carousel__track");
-const carouselPrev = document.querySelector(".carousel__control--prev");
-const carouselNext = document.querySelector(".carousel__control--next");
-
 const tabs = document.querySelectorAll(".tabs__tab");
 const catalogPanel = document.querySelector(".catalog__panel");
 const catalogGroups = document.querySelectorAll(".catalog__group");
@@ -106,21 +102,6 @@ function videoPauseHandler() {
   heroPauseButton.setAttribute("aria-pressed", String(isVideoPaused));
   heroPauseButton.setAttribute("aria-label", `${label} de portada`);
   heroPauseButton.setAttribute("title", `${label} de portada`);
-}
-
-/* --- Carrusel de novedades --- */
-function scrollCarousel(direction) {
-  const item = carouselTrack.querySelector(".carousel__item");
-  const step = item ? item.getBoundingClientRect().width : carouselTrack.clientWidth;
-  carouselTrack.scrollBy({ left: step * direction, behavior: "smooth" });
-}
-
-function carouselPrevHandler() {
-  scrollCarousel(-1);
-}
-
-function carouselNextHandler() {
-  scrollCarousel(1);
 }
 
 /* --- Tabs de la tienda --- */
@@ -563,11 +544,6 @@ if (heroVideo && heroPauseButton) {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     videoPauseHandler();
   }
-}
-
-if (carouselTrack && carouselPrev && carouselNext) {
-  carouselPrev.addEventListener("click", carouselPrevHandler);
-  carouselNext.addEventListener("click", carouselNextHandler);
 }
 
 /* Tienda */
