@@ -516,6 +516,17 @@ h4 {
   font-size: var(--fs-m);
 }
 
+.hero__pause {
+  position: absolute;
+  inset: auto var(--space-m) var(--space-m) auto;
+  padding: var(--space-xs) var(--space-m);
+  border: 0.0625rem solid var(--color-white);
+  border-radius: var(--radius-pill);
+  background: rgba(31, 27, 46, 0.7);
+  color: var(--color-white);
+  font-size: var(--fs-xs);
+}
+
 /* --- 6.2 Banner con imagen (Tienda y Servicio) --- */
 .main > .banner {
   position: relative;
@@ -606,6 +617,27 @@ h4 {
 
 .carousel__item {
   scroll-snap-align: start;
+}
+
+.carousel__control {
+  position: absolute;
+  inset: 45% auto auto var(--space-s);
+  z-index: 2;
+  display: none;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border: 0.0625rem solid var(--color-text);
+  border-radius: 50%;
+  background: var(--color-pill);
+  color: var(--color-white);
+  box-shadow: var(--shadow-pill);
+  font-size: var(--fs-l);
+  line-height: 1;
+}
+
+.carousel__control--next {
+  inset: 45% var(--space-s) auto auto;
 }
 
 /* --- 6.5 Sobre nosotros --- */
@@ -922,6 +954,90 @@ h4 {
   pointer-events: none;
 }
 
+/* Menú móvil */
+.header__menu-toggle {
+  grid-area: toggle;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  margin: 0 var(--space-m) 0 0;
+  border: 0.0625rem solid var(--color-text);
+  border-radius: 50%;
+  background: var(--color-pill);
+  box-shadow: var(--shadow-pill);
+}
+
+.header__menu-icon,
+.header__menu-icon::before,
+.header__menu-icon::after {
+  display: block;
+  width: 1.4rem;
+  height: 0.15rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-white);
+  transition: transform var(--duration) var(--ease), background var(--duration) var(--ease);
+}
+
+.header__menu-icon {
+  position: relative;
+}
+
+.header__menu-icon::before,
+.header__menu-icon::after {
+  content: "";
+  position: absolute;
+  inset: auto 0;
+}
+
+.header__menu-icon::before {
+  transform: translateY(-0.45rem);
+}
+
+.header__menu-icon::after {
+  transform: translateY(0.45rem);
+}
+
+.header--menu-open .header__menu-icon {
+  background: transparent;
+}
+
+.header--menu-open .header__menu-icon::before {
+  transform: rotate(45deg);
+}
+
+.header--menu-open .header__menu-icon::after {
+  transform: rotate(-45deg);
+}
+
+.header--js .nav--utility,
+.header--js .nav--main {
+  display: none;
+}
+
+.header--js.header--menu-open .nav--utility,
+.header--js.header--menu-open .nav--main {
+  display: block;
+}
+
+/* Buscador desplegable */
+.header--js .search {
+  display: none;
+}
+
+.header--js.header--search-open .search {
+  display: flex;
+}
+
+/* Tabs */
+.tabs__tab--active {
+  background: var(--color-pink);
+}
+
+.is-hidden {
+  display: none;
+}
+
 .auth__view--active {
   display: block;
 }
@@ -974,6 +1090,10 @@ h4 {
 
   .auth__box {
     padding: var(--space-xl) var(--space-xxl);
+  }
+
+  .carousel__control {
+    display: grid;
   }
 }
 
@@ -1030,6 +1150,15 @@ h4 {
     grid-template-columns: 1fr 1.5fr auto auto auto;
     align-items: center;
     padding: var(--space-xl) var(--space-xxl);
+  }
+
+  .header__menu-toggle {
+    display: none;
+  }
+
+  .header--js .nav--utility,
+  .header--js .nav--main {
+    display: block;
   }
 
   .carousel__track {

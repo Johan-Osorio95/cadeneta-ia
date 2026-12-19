@@ -35,6 +35,10 @@
       </svg>
     </a>
     <p class="header__brand">Cadeneta</p>
+
+    <button class="header__menu-toggle" type="button" aria-expanded="false" aria-controls="utility-nav main-nav" aria-label="Abrir menú" title="Abrir menú">
+      <span class="header__menu-icon" aria-hidden="true"></span>
+    </button>
     <nav class="nav nav--utility" id="utility-nav" aria-label="Ubicación, servicio y usuario">
       <ul class="nav__list">
         <li class="nav__item"><a class="pill pill--light" href="service.html#location" title="Ir a Ubicación">Ubicación</a></li>
@@ -73,11 +77,15 @@
         <p class="hero__text">Bolsos, prendas y amigurumis de crochet hechos punto a punto, en piezas únicas.</p>
         <a class="pill pill--pink hero__cta" href="shop.html" title="Ir a la tienda">Ver la tienda</a>
       </div>
+
+      <button class="hero__pause" type="button" aria-pressed="false" title="Pausar el vídeo" aria-label="Pausar el vídeo">Pausar vídeo</button>
     </section>
 
     <section class="news" aria-labelledby="news-title">
       <h2 class="section-title" id="news-title">Novedades</h2>
       <div class="carousel">
+
+        <button class="carousel__control carousel__control--prev" type="button" title="Ver novedades anteriores" aria-label="Ver novedades anteriores">‹</button>
         <ul class="carousel__track">
           <li class="carousel__item">
             <article class="product-card" data-id="amigurumi-martian" data-name="Amigurumi: Marciano" data-price="65000">
@@ -176,6 +184,8 @@
             </article>
           </li>
         </ul>
+
+        <button class="carousel__control carousel__control--next" type="button" title="Ver más novedades" aria-label="Ver más novedades">›</button>
       </div>
     </section>
 
