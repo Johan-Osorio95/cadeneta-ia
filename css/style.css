@@ -343,46 +343,6 @@ h4 {
   height: auto;
 }
 
-.logo__ring {
-  fill: var(--color-white);
-  stroke: var(--color-pink);
-  stroke-width: 3;
-}
-
-.logo__chain {
-  fill: none;
-  stroke: var(--color-band);
-  stroke-width: 3;
-  stroke-dasharray: 5 3;
-}
-
-.logo__ball--blue {
-  fill: #BAD2EE;
-}
-
-.logo__ball--pink {
-  fill: #F3BBCD;
-}
-
-.logo__thread {
-  fill: none;
-  stroke: var(--color-white);
-  stroke-width: 2;
-  stroke-linecap: round;
-}
-
-.logo__thread--pink {
-  stroke: #E093AE;
-}
-
-.logo__text {
-  fill: var(--color-text);
-  font-family: Georgia, serif;
-  font-size: 8px;
-  letter-spacing: 0.15em;
-  text-anchor: middle;
-}
-
 .header__brand {
   grid-area: brand;
   font-family: var(--font-display);
@@ -1428,7 +1388,7 @@ h4 {
   }
 
   .header__logo {
-    width: 7rem;
+    width: 8rem;
     margin: var(--space-s) var(--space-xl);
   }
 
