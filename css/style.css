@@ -935,7 +935,7 @@ h4 {
   background: var(--color-backdrop);
   opacity: 0;
   visibility: hidden;
-  transition: opacity var(--duration) var(--ease), visibility var(--duration) var(--ease);
+  transition: opacity var(--duration) var(--ease), visibility 0s linear var(--duration);
 }
 
 .cart {
@@ -952,7 +952,7 @@ h4 {
   overflow-y: auto;
   transform: translateX(100%);
   visibility: hidden;
-  transition: transform var(--duration) var(--ease), visibility var(--duration) var(--ease);
+  transition: transform var(--duration) var(--ease), visibility 0s linear var(--duration);
 }
 
 .cart__header {
@@ -1034,7 +1034,7 @@ h4 {
   background: var(--color-backdrop);
   opacity: 0;
   visibility: hidden;
-  transition: opacity var(--duration) var(--ease), visibility var(--duration) var(--ease);
+  transition: opacity var(--duration) var(--ease), visibility 0s linear var(--duration);
 }
 
 .modal__box {
@@ -1197,18 +1197,18 @@ h4 {
   display: block;
 }
 
-/* Carrito y modal abiertos */
-.is-open {
-  visibility: visible;
-}
-
+/* Carrito y modal abiertos (la visibilidad cambia al instante para poder mover el foco) */
 .cart.is-open {
   transform: translateX(0);
+  visibility: visible;
+  transition: transform var(--duration) var(--ease), visibility 0s;
 }
 
 .overlay.is-open,
 .modal.is-open {
   opacity: 1;
+  visibility: visible;
+  transition: opacity var(--duration) var(--ease), visibility 0s;
 }
 
 .page--locked {

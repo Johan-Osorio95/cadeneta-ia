@@ -367,7 +367,9 @@ function openCart(trigger) {
   document.body.classList.add("page--locked");
   cartPanel.setAttribute("aria-hidden", "false");
   cartToggle.setAttribute("aria-expanded", "true");
-  cartClose.focus();
+  window.requestAnimationFrame(function () {
+    cartClose.focus();
+  });
 }
 
 function closeCart() {
@@ -411,7 +413,9 @@ function trackOrderHandler(event) {
   trackingModal.classList.add("is-open");
   trackingModal.setAttribute("aria-hidden", "false");
   document.body.classList.add("page--locked");
-  trackingClose.focus();
+  window.requestAnimationFrame(function () {
+    trackingClose.focus();
+  });
 }
 
 function closeTrackingModal() {
