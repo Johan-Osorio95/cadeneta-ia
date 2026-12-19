@@ -18,7 +18,7 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
 | 0. Gobernanza y estructura del repositorio | `ia/gobernanza` | ✅ |
 | 1. Estructura base de las 5 páginas | `ia/estructura-base` | ✅ |
 | 2. Maquetación y responsive | `ia/maquetacion-paginas` | ✅ |
-| 3. Menú móvil, carrusel y tabs | `ia/menu-movil-y-tabs` | ⬜ |
+| 3. Menú móvil, carrusel y tabs | `ia/menu-movil-y-tabs` | ✅ |
 | 4. Carrito, modales y formularios | `ia/carrito-y-formularios` | ⬜ |
 | 5. Accesibilidad y validación W3C | `ia/accesibilidad-w3c` | ⬜ |
 | 6. Revisión manual, comparación y publicación | `manual/revision-y-comparacion` → `main` | ⬜ |
@@ -62,10 +62,10 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
 - ✅ Responsive *mobile first*: móvil, tablet y escritorio.
 
 ## Fase 3 · Interacción I — `ia/menu-movil-y-tabs`
-- ⬜ Menú hamburguesa (`menuToggleHandler`, `aria-expanded`, cierre con Escape).
-- ⬜ Carrusel de novedades con `scroll-snap` y botones anterior/siguiente.
-- ⬜ Tabs de la tienda (`tabClickHandler`, `aria-selected`, flechas del teclado).
-- ⬜ Botón de pausa del vídeo del hero.
+- ✅ Menú hamburguesa (`menuToggleHandler`, `aria-expanded`, cierre con Escape).
+- ✅ Carrusel de novedades con `scroll-snap` y botones anterior/siguiente.
+- ✅ Tabs de la tienda (`tabClickHandler`, `aria-selected`, flechas del teclado).
+- ✅ Botón de pausa del vídeo del hero.
 
 ## Fase 4 · Interacción II — `ia/carrito-y-formularios`
 - ⬜ Panel lateral del carrito: añadir, quitar, contador y total (`addToCartHandler`).
@@ -181,3 +181,4 @@ En el Figma aparece «Valor: $» sin cifra. ✅ Decisión: precios de ejemplo pr
 | 2026-12-19 | `main` | Claude | `merge:` integra `ia/gobernanza` tras la aprobación. |
 | 2026-12-19 | `ia/estructura-base` | Claude (Maquetador) | 5 páginas con head SEO/OG, header y footer globales, CSS base, JS con 4 bloques, imágenes webp+jpg, vídeo y logo. W3C HTML y CSS: 0 errores. |
 | 2026-12-19 | `ia/maquetacion-paginas` | Claude (Maquetador) | Contenido de las 5 páginas, catálogo en Grid, carrusel con scroll-snap, formularios y responsive móvil/tablet/escritorio. W3C: 0 errores. |
+| 2026-12-19 | `ia/menu-movil-y-tabs` | Claude (Interacción) | Menú hamburguesa con aria-expanded, buscador desplegable, carrusel, tabs con flechas de teclado, búsqueda ?q= y pausa de vídeo. Probado en Chrome sin errores de consola. |
