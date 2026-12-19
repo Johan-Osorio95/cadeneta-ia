@@ -451,14 +451,7 @@ h4 {
   background: var(--color-white);
 }
 
-/* --- 5.6 Flechas del Figma --- */
-.scroll-down {
-  display: block;
-  width: 3rem;
-  margin: 0 auto;
-}
-
-.scroll-down__arrow,
+/* --- 5.6 Flecha del Figma (volver arriba) --- */
 .footer__arrow {
   width: 100%;
   height: auto;

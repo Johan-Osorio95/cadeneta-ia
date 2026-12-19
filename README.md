@@ -132,6 +132,7 @@ Paleta: rosa `#FFD8D8`, azul `#8EC5FF`, añil `#372AAC`, rosa etiqueta `#FAB1D9`
 | NOVEDADES como en el Figma (petición propia) | Cuadrícula de dos filas de tres en lugar del carrusel deslizable que había propuesto la IA. | La IA había cambiado el diseño del Figma (dos filas) por un carrusel sin que se lo pidiera. | _Completar_ | `ia/novedades-cuadricula` |
 | Botones de la portada (petición propia) | La IA había añadido un segundo botón «Novedades» que solo bajaba dentro de la misma página. | — | Se deja un único botón, «Ver la tienda». | `ia/portada-un-boton` |
 | Botón Ubicación del header (decisión propia) | — | — | Se quita porque llevaba a la misma página que Servicio; el mapa se mantiene en Servicio. | `ia/header-sin-ubicacion` |
+| Flecha de bajar e imágenes (petición propia) | Reexportación de las fotos a 900 px de ancho (banners a 1800 px) con calidad 88 y enfoque suave. | — | Se quita la flecha roja de bajar; se mantiene la de volver arriba. | `ia/imagenes-hd` |
 | Textos de la web | Textos de ejemplo de todas las páginas. | — | _Completar_ | — |
 
 > El historial de Git lo demuestra: los commits `ia:` son de la IA y los `fix:` serán tus
