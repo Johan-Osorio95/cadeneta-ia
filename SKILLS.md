@@ -125,5 +125,15 @@ Colores tomados directamente del diseño de Figma de la PEC 3 (`docs/figma/`).
 | `--color-error` | `#D00000` | Mensajes de error de formulario (texto) | 5,70:1 sobre blanco ✅ |
 | Colores del logotipo | `#F3BBCD`, `#BAD2EE`, `#9B8493` | Solo dentro del SVG del logo | — |
 
+## Registro de revisiones
+
+| Rama | W3C HTML | W3C CSS | axe-core | Consola | Fallos encontrados y corregidos |
+|------|----------|---------|----------|---------|---------------------------------|
+| `ia/estructura-base` | ✅ 0 | ✅ 0 | — | ✅ | — |
+| `ia/maquetacion-paginas` | ✅ 0 | ✅ 0 | — | ✅ | — |
+| `ia/menu-movil-y-tabs` | ✅ 0 | ✅ 0 | — | ✅ | — |
+| `ia/carrito-y-formularios` | ❌ 10 → ✅ 0 | ✅ 0 | — | ✅ | `role="dialog"` en `<aside>`; foco que no entraba en el carrito. |
+| `ia/accesibilidad-w3c` | ✅ 0 | ✅ 0 | ✅ 0 | ✅ | 7 `aria-label` sin el texto visible (WCAG 2.5.3); foco poco visible sobre el vídeo y las píldoras añil; header fijo que tapaba el campo enfocado. |
+
 > Antes de fusionar una rama de IA, repasar esta lista. La IA debe corregir lo que no cumpla; la
 > alumna verifica el resultado.

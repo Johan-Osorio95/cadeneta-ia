@@ -154,6 +154,14 @@ h4 {
   outline-offset: 0.2rem;
 }
 
+/* Foco blanco sobre fondos oscuros (vídeo y píldoras añil) */
+.hero :focus-visible,
+.pill--dark:focus-visible,
+.button:focus-visible {
+  outline-color: var(--color-white);
+  box-shadow: 0 0 0 0.35rem var(--color-pill);
+}
+
 /* ==========================================================================
    3. UTILIDADES
    ========================================================================== */
@@ -1313,6 +1321,11 @@ h4 {
 
 /* --- Escritorio (≥ 64em / 1024 px) --- */
 @media (min-width: 64em) {
+  /* El header fijo no tapa el foco ni las anclas (WCAG 2.4.11) */
+  html {
+    scroll-padding: 11rem 0 0;
+  }
+
   .header {
     position: sticky;
     inset: 0 0 auto;

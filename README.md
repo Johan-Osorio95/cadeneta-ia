@@ -95,41 +95,66 @@ Paleta: rosa `#FFD8D8`, azul `#8EC5FF`, añil `#372AAC`, rosa etiqueta `#FAB1D9`
 
 | Herramienta | Para qué se ha usado |
 |-------------|----------------------|
-| Claude (Claude Code, modelo Claude Opus 5.5) | Estructura del repositorio, archivos de gobernanza, HTML, CSS y JavaScript por ramas. |
-| _Completar_ | _Por ejemplo: generación de textos, revisión de errores, optimización de imágenes…_ |
+| **Claude** (Claude Code, modelo Claude Opus 5.5) | Estructura del repositorio y archivos de gobernanza, extracción de imágenes y paleta de los PDF de Figma, HTML, CSS y JavaScript de cada rama, montaje del vídeo del hero y revisión de accesibilidad. |
+| **Validador W3C Nu Html Checker** (`vnu.jar`, el mismo motor que validator.w3.org) | Validar las 5 páginas y `style.css` antes de cada *merge*. |
+| **axe-core** (Deque) en Chrome sin interfaz | Auditoría automática de accesibilidad WCAG 2.1 AA en móvil y escritorio. |
+| _Completar si usaste otras_ | _Por ejemplo: generación de textos, revisión de errores…_ |
 
 ### Prompts principales
 
-> Copiar aquí los prompts más importantes, tal como se escribieron, indicando en qué rama se
-> usaron.
-
-1. **Prompt inicial (`ia/gobernanza`)** — «Actúa como un desarrollador web senior especializado
+1. **Prompt inicial (todas las ramas).** «Actúa como un desarrollador web senior especializado
    en HTML5 semántico, CSS3 moderno y JavaScript Vanilla (ES6+). Vamos a desarrollar la PEC 6:
    segunda versión completa de la tienda artesanal "Cadeneta"… MODO PLAN PRIMERO: antes de
    generar código HTML/CSS/JS, crea primero la estructura del repositorio, los archivos de
    gobernanza Markdown y los archivos de Git, preséntame el plan paso a paso por ramas y espera
-   mi confirmación.» _(Resumido: el prompt completo incluía las reglas de AGENTS.md y SKILLS.md y
-   el contenido de las 5 páginas.)_
-2. **`ia/estructura-base`** — _Completar_
-3. **`ia/maquetacion-paginas`** — _Completar_
-4. **`ia/menu-movil-y-tabs`** — _Completar_
-5. **`ia/carrito-y-formularios`** — _Completar_
-6. **`ia/accesibilidad-w3c`** — _Completar_
+   mi confirmación.» _(Resumido: el prompt completo incluía todas las reglas que ahora están en
+   `AGENTS.md` y `SKILLS.md` y el contenido de las 5 páginas.)_
+2. **Diseño de referencia.** Se adjuntaron los PDF del Figma de la PEC 3 (Inicio, Tienda, Mi
+   pedido, Servicio, Usuario) y se pidió ajustar la paleta y el plan al diseño.
+3. **Decisiones sobre el plan.** «Fuente: Pompiere». «El resto sí» (vídeo montado con las fotos,
+   buscador desplegable, «Servicio» en las 5 páginas, Minibolso gato y Bolso Halloween en
+   «Bolsos», precios de ejemplo). «No los tengo, búscalos en internet; el vídeo, saca uno de
+   internet o monta uno corto con las fotos.»
+4. _Completar con los prompts que uses en tu revisión manual._
 
 ### Partes generadas con IA vs. cambios manuales
 
-| Parte | Generado con IA | Corregido / mejorado a mano | Rama |
-|-------|-----------------|-----------------------------|------|
-| Estructura y gobernanza | Carpetas, `.gitignore`, `.gitattributes`, AGENTS, SKILLS, GIT, PLAN, README. | _Completar_ | `ia/gobernanza` |
-| HTML de las 5 páginas | _Completar_ | _Completar_ | `ia/estructura-base`, `ia/maquetacion-paginas` |
-| CSS | _Completar_ | _Completar_ | `ia/maquetacion-paginas` |
-| Menú, carrusel y tabs | _Completar_ | _Completar_ | `ia/menu-movil-y-tabs` |
-| Carrito, modales y formularios | _Completar_ | _Completar_ | `ia/carrito-y-formularios` |
-| Accesibilidad y W3C | _Completar_ | _Completar_ | `ia/accesibilidad-w3c` |
-| Textos de la web | _Completar_ | _Completar_ | — |
+| Parte | Generado con IA | Errores que la propia revisión detectó y corrigió | Corregido / mejorado a mano | Rama |
+|-------|-----------------|---------------------------------------------------|-----------------------------|------|
+| Estructura y gobernanza | Carpetas, `.gitignore`, `.gitattributes`, AGENTS, SKILLS, GIT, PLAN, README. Extracción de las 20 fotos y 3 banners de los PDF de Figma; paleta del Figma con contrastes calculados. | La primera paleta salió del logotipo, no del Figma (no había capturas); se rehízo al recibir los PDF. | _Completar_ | `ia/gobernanza` |
+| HTML de las 5 páginas | `<head>` con SEO y Open Graph, header y footer comunes, contenido de cada página, textos de ejemplo y precios de ejemplo. | — | _Completar_ | `ia/estructura-base`, `ia/maquetacion-paginas` |
+| CSS | `style.css` en 9 secciones, BEM, variables del Figma, Grid y Flexbox, carrusel con `scroll-snap`, responsive *mobile first*. | — | _Completar_ | `ia/estructura-base`, `ia/maquetacion-paginas` |
+| Vídeo del hero | Vídeo de 15 s montado con las fotos del proyecto (`.webm` + `.mp4`) y póster. | — | _Completar_ | `ia/estructura-base` |
+| Menú, buscador, carrusel y tabs | `menuToggleHandler`, `searchToggleHandler`, carrusel, tabs con flechas de teclado, búsqueda `?q=`, pausa del vídeo. | — | _Completar_ | `ia/menu-movil-y-tabs` |
+| Carrito, modal y formularios | Carrito lateral con `localStorage`, modal «Seguir pedido», validación con mensajes en el DOM, vistas de cuenta. | 1) `role="dialog"` en un `<aside>` (error W3C): se cambió a `<div>`. 2) Al abrir el carrito el foco no entraba porque `visibility` tenía transición: se quitó el retardo al abrir. | _Completar_ | `ia/carrito-y-formularios` |
+| Accesibilidad y W3C | Auditoría W3C + axe-core, nombres accesibles alineados con el texto visible, foco visible sobre fondos oscuros, header fijo que no tapa el foco. | 7 botones cuyo `aria-label` no contenía el texto visible (WCAG 2.5.3), p. ej. «Siguiente» → «Iniciar sesión». | _Completar_ | `ia/accesibilidad-w3c` |
+| Textos de la web | Textos de ejemplo de todas las páginas. | — | _Completar_ | — |
 
-> El historial de Git lo demuestra: los commits `ia:` son de la IA y los `fix:` son correcciones
-> manuales (`git log --oneline --graph`).
+> El historial de Git lo demuestra: los commits `ia:` son de la IA y los `fix:` serán tus
+> correcciones manuales (`git log --oneline --graph`).
+
+### Contenido de ejemplo que debes revisar
+
+- **Precios:** inventados por la IA (en el Figma aparece «Valor: $» sin cifra).
+- **Ubicación:** Cali, Colombia, como ejemplo. Cambia la dirección del texto y del `<iframe>` en
+  `service.html`.
+- **Teléfono y correo:** `+57 300 123 4567` y `hola@cadeneta.example` son ficticios.
+- **Redes sociales:** enlazan a las páginas generales de Instagram, YouTube y Facebook.
+- **Tipografía:** el signo «¿» de Pompiere es muy pequeño y parece un punto; es el diseño de la
+  fuente, no una errata.
+
+### Validación
+
+| Prueba | Resultado |
+|--------|-----------|
+| W3C HTML (5 páginas) | 0 errores, 0 avisos |
+| W3C CSS | 0 errores |
+| axe-core WCAG 2.1 AA (móvil 390 px y escritorio 1366 px) | 0 incumplimientos |
+| Consola de Chrome en las 5 páginas | Sin errores |
+| Medidas relativas en `style.css` | 97,6 % (`rem`, `em`, `%`, `vh`, `vw`, `fr`, `ch`) |
+| Prohibiciones (`!important`, IDs en CSS, `transition: all`, `z-index` > 100, `style=`, `onclick=`, `var`, `innerHTML`, `.style`, `alert()`) | Ninguna |
+
+Capturas de la versión con IA en [`docs/screenshots/`](docs/screenshots/) (escritorio y móvil).
 
 ---
 

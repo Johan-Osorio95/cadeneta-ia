@@ -101,8 +101,8 @@ La **alumna** revisa, adapta y decide el resultado final de cada rama antes del 
 | Rama | Agente | Herramienta | Qué generó | Revisión manual |
 |------|--------|-------------|------------|-----------------|
 | `ia/gobernanza` | Maquetador | Claude (Claude Code) | Estructura de carpetas, `.gitignore`, `.gitattributes`, `AGENTS.md`, `SKILLS.md`, `GIT.md`, `PLAN.md`, `README.md`; extracción de imágenes y paleta desde los PDF de Figma. | ⬜ Pendiente de revisión |
-| `ia/estructura-base` | Maquetador | | | |
-| `ia/maquetacion-paginas` | Maquetador | | | |
-| `ia/menu-movil-y-tabs` | Interacción | | | |
-| `ia/carrito-y-formularios` | Interacción | | | |
-| `ia/accesibilidad-w3c` | Revisor de accesibilidad | | | |
+| `ia/estructura-base` | Maquetador | Claude (Claude Code) | 5 páginas con `<head>` SEO/OG, header y footer, CSS base, JS con 4 bloques, imágenes webp + jpg, vídeo y logotipo. | ⬜ Pendiente |
+| `ia/maquetacion-paginas` | Maquetador | Claude (Claude Code) | Contenido de las páginas, catálogo en Grid, carrusel con scroll-snap, formularios y responsive. | ⬜ Pendiente |
+| `ia/menu-movil-y-tabs` | Interacción | Claude (Claude Code) | Menú hamburguesa, buscador desplegable, carrusel, tabs accesibles, búsqueda y pausa de vídeo. | ⬜ Pendiente |
+| `ia/carrito-y-formularios` | Interacción | Claude (Claude Code) | Carrito con localStorage, modal de seguimiento, validación de formularios y vistas de cuenta. | ⬜ Pendiente |
+| `ia/accesibilidad-w3c` | Revisor de accesibilidad | Claude (Claude Code) + W3C + axe-core | Validación completa, nombres accesibles (WCAG 2.5.3), foco visible y header que no tapa el foco. | ⬜ Pendiente |
