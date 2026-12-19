@@ -73,16 +73,31 @@
         <source src="video/hero-crochet.mp4" type="video/mp4">
       </video>
       <div class="hero__content">
+        <p class="hero__eyebrow">Crochet artesanal · Piezas únicas</p>
         <h1 class="hero__title" id="hero-title">Tejidos a mano con alma de cadeneta</h1>
-        <p class="hero__text">Bolsos, prendas y amigurumis de crochet hechos punto a punto, en piezas únicas.</p>
-        <a class="pill pill--pink hero__cta" href="shop.html" title="Ir a la tienda">Ver la tienda</a>
+        <p class="hero__text">Bolsos, prendas y amigurumis hechos punto a punto, pensados para acompañarte muchos inviernos.</p>
+        <div class="hero__actions">
+          <a class="pill pill--pink hero__cta" href="shop.html" title="Ir a la tienda">Ver la tienda</a>
+          <a class="pill pill--outline hero__cta" href="#news" title="Ver las novedades">Novedades</a>
+        </div>
       </div>
 
       <button class="hero__pause" type="button" aria-pressed="false" title="Pausar vídeo de portada" aria-label="Pausar vídeo de portada">Pausar vídeo</button>
     </section>
 
-    <section class="news" aria-labelledby="news-title">
+    <section class="benefits" aria-labelledby="benefits-title">
+      <h2 class="visually-hidden" id="benefits-title">Por qué comprar en Cadeneta</h2>
+      <ul class="benefits__list">
+        <li class="benefits__item"><span class="benefits__icon" aria-hidden="true">✿</span> Hecho a mano, punto a punto</li>
+        <li class="benefits__item"><span class="benefits__icon" aria-hidden="true">✈</span> Envíos a todo el país</li>
+        <li class="benefits__item"><span class="benefits__icon" aria-hidden="true">♡</span> Piezas únicas y por encargo</li>
+        <li class="benefits__item"><span class="benefits__icon" aria-hidden="true">↺</span> Cambios en 30 días</li>
+      </ul>
+    </section>
+
+    <section class="news" id="news" aria-labelledby="news-title">
       <h2 class="section-title" id="news-title">Novedades</h2>
+      <p class="section-subtitle">Recién salidas del telar: piezas nuevas de esta temporada.</p>
       <div class="carousel">
 
         <button class="carousel__control carousel__control--prev" type="button" title="Ver novedades anteriores" aria-label="Ver novedades anteriores">‹</button>
@@ -90,11 +105,12 @@
           <li class="carousel__item">
             <article class="product-card" data-id="amigurumi-martian" data-name="Amigurumi: Marciano" data-price="65000">
               <div class="product-card__label">
+                <p class="product-card__badge">Nuevo</p>
                 <h3 class="product-card__title">Amigurumi: Marciano</h3>
                 <p class="product-card__price">Valor: $65.000</p>
                 <div class="product-card__actions">
                   <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Amigurumi: Marciano al carrito" aria-label="Añadir Amigurumi: Marciano al carrito">Carrito</button>
-                  <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Amigurumi: Marciano" aria-label="Comprar Amigurumi: Marciano">Comprar</button>
+                  <button class="pill pill--dark product-card__button" type="button" data-action="buy" title="Comprar Amigurumi: Marciano" aria-label="Comprar Amigurumi: Marciano">Comprar</button>
                 </div>
               </div>
               <picture class="product-card__media">
@@ -106,11 +122,12 @@
           <li class="carousel__item">
             <article class="product-card" data-id="bag-dark-pink" data-name="Bolso rosa oscuro" data-price="120000">
               <div class="product-card__label">
+                <p class="product-card__badge">Nuevo</p>
                 <h3 class="product-card__title">Bolso rosa oscuro</h3>
                 <p class="product-card__price">Valor: $120.000</p>
                 <div class="product-card__actions">
                   <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Bolso rosa oscuro al carrito" aria-label="Añadir Bolso rosa oscuro al carrito">Carrito</button>
-                  <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Bolso rosa oscuro" aria-label="Comprar Bolso rosa oscuro">Comprar</button>
+                  <button class="pill pill--dark product-card__button" type="button" data-action="buy" title="Comprar Bolso rosa oscuro" aria-label="Comprar Bolso rosa oscuro">Comprar</button>
                 </div>
               </div>
               <picture class="product-card__media">
@@ -122,11 +139,12 @@
           <li class="carousel__item">
             <article class="product-card" data-id="sweater-fuchsia-black" data-name="Suéter fucsia y negro" data-price="180000">
               <div class="product-card__label">
+                <p class="product-card__badge">Nuevo</p>
                 <h3 class="product-card__title">Suéter fucsia y negro</h3>
                 <p class="product-card__price">Valor: $180.000</p>
                 <div class="product-card__actions">
                   <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Suéter fucsia y negro al carrito" aria-label="Añadir Suéter fucsia y negro al carrito">Carrito</button>
-                  <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Suéter fucsia y negro" aria-label="Comprar Suéter fucsia y negro">Comprar</button>
+                  <button class="pill pill--dark product-card__button" type="button" data-action="buy" title="Comprar Suéter fucsia y negro" aria-label="Comprar Suéter fucsia y negro">Comprar</button>
                 </div>
               </div>
               <picture class="product-card__media">
@@ -138,11 +156,12 @@
           <li class="carousel__item">
             <article class="product-card" data-id="amigurumi-toothless" data-name="Amigurumi Chimuelo" data-price="70000">
               <div class="product-card__label">
+                <p class="product-card__badge">Nuevo</p>
                 <h3 class="product-card__title">Amigurumi Chimuelo</h3>
                 <p class="product-card__price">Valor: $70.000</p>
                 <div class="product-card__actions">
                   <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Amigurumi Chimuelo al carrito" aria-label="Añadir Amigurumi Chimuelo al carrito">Carrito</button>
-                  <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Amigurumi Chimuelo" aria-label="Comprar Amigurumi Chimuelo">Comprar</button>
+                  <button class="pill pill--dark product-card__button" type="button" data-action="buy" title="Comprar Amigurumi Chimuelo" aria-label="Comprar Amigurumi Chimuelo">Comprar</button>
                 </div>
               </div>
               <picture class="product-card__media">
@@ -154,11 +173,12 @@
           <li class="carousel__item">
             <article class="product-card" data-id="bag-green" data-name="Bolso verde viche" data-price="120000">
               <div class="product-card__label">
+                <p class="product-card__badge">Nuevo</p>
                 <h3 class="product-card__title">Bolso verde viche</h3>
                 <p class="product-card__price">Valor: $120.000</p>
                 <div class="product-card__actions">
                   <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Bolso verde viche al carrito" aria-label="Añadir Bolso verde viche al carrito">Carrito</button>
-                  <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Bolso verde viche" aria-label="Comprar Bolso verde viche">Comprar</button>
+                  <button class="pill pill--dark product-card__button" type="button" data-action="buy" title="Comprar Bolso verde viche" aria-label="Comprar Bolso verde viche">Comprar</button>
                 </div>
               </div>
               <picture class="product-card__media">
@@ -170,11 +190,12 @@
           <li class="carousel__item">
             <article class="product-card" data-id="bag-light-pink" data-name="Bolso rosa claro" data-price="135000">
               <div class="product-card__label">
+                <p class="product-card__badge">Nuevo</p>
                 <h3 class="product-card__title">Bolso rosa claro</h3>
                 <p class="product-card__price">Valor: $135.000</p>
                 <div class="product-card__actions">
                   <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Bolso rosa claro al carrito" aria-label="Añadir Bolso rosa claro al carrito">Carrito</button>
-                  <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Bolso rosa claro" aria-label="Comprar Bolso rosa claro">Comprar</button>
+                  <button class="pill pill--dark product-card__button" type="button" data-action="buy" title="Comprar Bolso rosa claro" aria-label="Comprar Bolso rosa claro">Comprar</button>
                 </div>
               </div>
               <picture class="product-card__media">
