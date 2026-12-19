@@ -65,6 +65,70 @@
   <main class="main" id="main-content">
     <section class="auth" aria-labelledby="auth-title">
       <h1 class="auth__title" id="auth-title">Inicia sesión</h1>
+
+      <div class="auth__box">
+        <div class="auth__view auth__view--active" data-view="login" data-title="Inicia sesión">
+          <form class="form auth-form" action="#" method="post" novalidate>
+          <div class="form__field">
+            <label class="form__label" for="login-email">Correo</label>
+            <input class="form__input" id="login-email" type="email" name="email" autocomplete="email" required>
+            <p class="form__error" id="login-email-error"></p>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="login-password">Contraseña</label>
+            <input class="form__input" id="login-password" type="password" name="password" autocomplete="current-password" required minlength="6">
+            <p class="form__error" id="login-password-error"></p>
+          </div>
+            <div class="form__actions">
+              <button class="button button--ghost" type="button" data-target="register" title="Crear una cuenta nueva" aria-label="Crear una cuenta nueva">Crear cuenta</button>
+              <button class="button" type="submit" title="Iniciar sesión" aria-label="Iniciar sesión">Siguiente</button>
+            </div>
+            <button class="auth__link" type="button" data-target="recover" title="Recuperar mi contraseña" aria-label="Recuperar mi contraseña">Olvidé mi contraseña</button>
+            <p class="form__status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="auth__view" data-view="register" data-title="Crea tu cuenta">
+          <form class="form auth-form" action="#" method="post" novalidate>
+          <div class="form__field">
+            <label class="form__label" for="register-name">Nombre</label>
+            <input class="form__input" id="register-name" type="text" name="name" autocomplete="name" required>
+            <p class="form__error" id="register-name-error"></p>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="register-email">Correo</label>
+            <input class="form__input" id="register-email" type="email" name="email" autocomplete="email" required>
+            <p class="form__error" id="register-email-error"></p>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="register-password">Contraseña (mínimo 6 caracteres)</label>
+            <input class="form__input" id="register-password" type="password" name="password" autocomplete="new-password" required minlength="6">
+            <p class="form__error" id="register-password-error"></p>
+          </div>
+            <div class="form__actions">
+              <button class="button button--ghost" type="button" data-target="login" title="Volver a iniciar sesión" aria-label="Volver a iniciar sesión">Ya tengo cuenta</button>
+              <button class="button" type="submit" title="Crear la cuenta" aria-label="Crear la cuenta">Crear cuenta</button>
+            </div>
+            <p class="form__status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="auth__view" data-view="recover" data-title="Recupera tu contraseña">
+          <form class="form auth-form" action="#" method="post" novalidate>
+            <p class="auth__help">Escribe tu correo y te enviaremos un enlace para crear una contraseña nueva.</p>
+          <div class="form__field">
+            <label class="form__label" for="recover-email">Correo</label>
+            <input class="form__input" id="recover-email" type="email" name="email" autocomplete="email" required>
+            <p class="form__error" id="recover-email-error"></p>
+          </div>
+            <div class="form__actions">
+              <button class="button button--ghost" type="button" data-target="login" title="Volver a iniciar sesión" aria-label="Volver a iniciar sesión">Volver</button>
+              <button class="button" type="submit" title="Enviar enlace de recuperación" aria-label="Enviar enlace de recuperación">Enviar enlace</button>
+            </div>
+            <p class="form__status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
     </section>
   </main>
 
