@@ -205,3 +205,4 @@ En el Figma aparece «Valor: $» sin cifra. ✅ Decisión: precios de ejemplo pr
 | 2026-12-19 | `ia/accesibilidad-w3c` | Claude (Revisor de accesibilidad) | W3C HTML/CSS 0 errores, axe-core 0 incumplimientos, 97,6 % de medidas relativas, nombres accesibles WCAG 2.5.3 y foco visible. |
 | 2026-12-19 | `ia/diseno-elegante` | Jeidy + Claude (Maquetador) | Jeidy pide un diseño más elegante, vídeo sin temblor e imágenes centradas. La IA rehace el vídeo y pule tarjetas, carrusel y portada; detecta y corrige un desbordamiento horizontal en móvil. |
 | 2026-12-19 | `ia/novedades-cuadricula` | Jeidy + Claude (Maquetador) | Jeidy detecta que la IA cambió NOVEDADES (dos filas en el Figma) por un carrusel. Se vuelve a la cuadrícula del Figma. |
+| 2026-12-19 | `ia/portada-un-boton` | Jeidy + Claude (Maquetador) | Jeidy señala que el botón «Novedades» de la portada solo bajaba dentro de la misma página. Se deja un único botón, «Ver la tienda». |
