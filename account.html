@@ -155,5 +155,19 @@
       <li><a class="footer__link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" title="Facebook de Cadeneta (se abre en una pestaña nueva)">Facebook</a></li>
     </ul>
   </footer>
+
+  <button class="overlay" type="button" tabindex="-1" title="Cerrar" aria-label="Cerrar panel"></button>
+
+  <div class="cart" id="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
+    <div class="cart__header">
+      <h2 class="cart__title" id="cart-title">Tu carrito</h2>
+      <button class="cart__close" type="button" title="Cerrar carrito" aria-label="Cerrar carrito">✕</button>
+    </div>
+    <p class="cart__empty">Tu carrito está vacío. ¡Descubre nuestras novedades!</p>
+    <ul class="cart__list"></ul>
+    <p class="cart__total">Total: <span class="cart__total-value">$0</span></p>
+    <button class="button cart__checkout" type="button" title="Finalizar la compra" aria-label="Finalizar la compra">Finalizar compra</button>
+    <p class="cart__message" role="status" aria-live="polite"></p>
+  </div>
 </body>
 </html>
