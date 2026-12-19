@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda · Cadeneta</title>
+  <meta name="description" content="Catálogo completo de Cadeneta: bolsos, blusas y accesorios de crochet hechos a mano, filtrados por categoría.">
+  <meta name="author" content="Jeidy">
+  <meta name="theme-color" content="#8EC5FF">
+  <meta property="og:title" content="Tienda · Cadeneta">
+  <meta property="og:description" content="Catálogo completo de Cadeneta: bolsos, blusas y accesorios de crochet hechos a mano, filtrados por categoría.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/og-cadeneta.jpg">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Cadeneta">
+  <link rel="icon" href="img/logo/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/pompiere-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body class="page page--shop">
+  <a class="skip-link" href="#main-content" title="Saltar al contenido principal">Saltar al contenido</a>
+
+  <header class="header">
+    <a class="header__logo" href="index.html" title="Cadeneta, ir al inicio" aria-label="Cadeneta, tejidos a mano. Ir al inicio">
+      <svg class="header__logo-svg" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+        <circle class="logo__ring" cx="60" cy="60" r="55"/>
+        <circle class="logo__chain" cx="60" cy="60" r="49"/>
+        <circle class="logo__ball logo__ball--blue" cx="50" cy="48" r="17"/>
+        <path class="logo__thread" d="M36 40c9 6 19 7 28-1M35 50c10 6 21 6 31-2M38 59c8 4 16 4 24-1"/>
+        <circle class="logo__ball logo__ball--pink" cx="72" cy="58" r="15"/>
+        <path class="logo__thread logo__thread--pink" d="M60 50l22 16M62 62l18 6M70 45l12 22"/>
+        <text class="logo__text" x="60" y="88">TEJIDOS</text>
+        <text class="logo__text" x="60" y="98">A MANO</text>
+      </svg>
+    </a>
+    <p class="header__brand">Cadeneta</p>
+    <nav class="nav nav--utility" id="utility-nav" aria-label="Ubicación, servicio y usuario">
+      <ul class="nav__list">
+        <li class="nav__item"><a class="pill pill--light" href="service.html#location" title="Ir a Ubicación">Ubicación</a></li>
+        <li class="nav__item"><a class="pill pill--light" href="service.html" title="Ir a Servicio">Servicio</a></li>
+        <li class="nav__item"><a class="pill pill--light" href="account.html" title="Ir a Usuario">Usuario</a></li>
+      </ul>
+    </nav>
+    <nav class="nav nav--main" id="main-nav" aria-label="Navegación principal">
+      <ul class="nav__list">
+        <li class="nav__item"><a class="pill pill--dark" href="index.html" title="Ir a Inicio">Inicio</a></li>
+        <li class="nav__item"><a class="pill pill--dark pill--active" href="shop.html" title="Ir a Tienda" aria-current="page">Tienda</a></li>
+        <li class="nav__item"><a class="pill pill--dark" href="orders.html" title="Ir a Mi pedido">Mi pedido</a></li>
+      </ul>
+    </nav>
+    <div class="header__actions">
+      <button class="pill pill--dark cart-toggle" type="button" aria-expanded="false" aria-controls="cart-panel" title="Abrir carrito" aria-label="Abrir carrito (0 productos)">
+        Carrito <span class="cart-toggle__count" aria-hidden="true">0</span>
+      </button>
+      <button class="pill pill--dark search-toggle" type="button" aria-expanded="false" aria-controls="search-form" title="Mostrar buscador" aria-label="Mostrar buscador">Buscar</button>
+    </div>
+    <form class="search" id="search-form" role="search" action="shop.html" method="get">
+      <label class="search__label" for="search-input">Buscar productos</label>
+      <input class="search__input" id="search-input" type="search" name="q" placeholder="Bolso, amigurumi, blusa…" autocomplete="off">
+      <button class="pill pill--dark search__button" type="submit" title="Buscar en la tienda" aria-label="Buscar en la tienda">Buscar</button>
+    </form>
+  </header>
+
+  <main class="main" id="main-content">
+    <section class="banner" aria-labelledby="shop-title">
+      <picture class="banner__media">
+        <source srcset="img/hero/hero-shop.webp" type="image/webp">
+        <img class="banner__media-img" src="img/hero/hero-shop.jpg" alt="None">
+      </picture>
+      <h1 class="banner__title" id="shop-title">Tienda</h1>
+    </section>
+  </main>
+
+  <footer class="footer" id="site-footer">
+    <p class="footer__brand">Cadeneta</p>
+    <p class="footer__copy">© 2026 Cadeneta - Todos los derechos reservados</p>
+    <a class="footer__top" href="#top" title="Volver arriba" aria-label="Volver arriba">
+      <svg class="footer__arrow" viewBox="0 0 40 24" aria-hidden="true" focusable="false"><path d="M20 0 40 24H0Z"/></svg>
+    </a>
+    <nav class="footer__nav" aria-label="Enlaces del pie de página">
+      <ul class="footer__list">
+        <li><a class="footer__link" href="index.html#about" title="Entérate de nosotros">Entérate de nosotros</a></li>
+        <li><a class="footer__link" href="orders.html" title="Seguimiento del pedido">Seguimiento del pedido</a></li>
+        <li><a class="footer__link" href="service.html" title="Atención al cliente">Atención al cliente</a></li>
+      </ul>
+    </nav>
+    <ul class="footer__list footer__list--social">
+      <li><a class="footer__link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" title="Instagram de Cadeneta (se abre en una pestaña nueva)">Instagram</a></li>
+      <li><a class="footer__link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" title="YouTube de Cadeneta (se abre en una pestaña nueva)">YouTube</a></li>
+      <li><a class="footer__link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" title="Facebook de Cadeneta (se abre en una pestaña nueva)">Facebook</a></li>
+    </ul>
+  </footer>
+</body>
+</html>
