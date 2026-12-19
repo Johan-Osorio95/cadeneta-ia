@@ -281,18 +281,6 @@ h4 {
   color: var(--color-text);
 }
 
-.pill--outline {
-  border-color: var(--color-white);
-  background: transparent;
-  color: var(--color-white);
-  box-shadow: none;
-}
-
-.pill--outline:hover {
-  background: rgba(255, 255, 255, 0.15);
-  box-shadow: none;
-}
-
 .pill--pink,
 .pill--active {
   background: var(--color-pink);
@@ -570,18 +558,14 @@ h4 {
   text-shadow: 0 0.15rem 1rem rgba(31, 27, 46, 0.5);
 }
 
+.hero__cta {
+  margin: var(--space-s) 0 0;
+}
+
 .hero__text {
   max-width: 42ch;
   font-size: var(--fs-m);
   text-shadow: 0 0.1rem 0.5rem rgba(31, 27, 46, 0.6);
-}
-
-.hero__actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: var(--space-m);
-  margin: var(--space-s) 0 0;
 }
 
 /* --- Franja de ventajas --- */
