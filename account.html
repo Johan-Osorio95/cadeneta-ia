@@ -57,7 +57,7 @@
       <button class="pill pill--dark cart-toggle" type="button" aria-expanded="false" aria-controls="cart-panel" title="Abrir carrito" aria-label="Abrir carrito (0 productos)">
         Carrito <span class="cart-toggle__count" aria-hidden="true">0</span>
       </button>
-      <button class="pill pill--dark search-toggle" type="button" aria-expanded="false" aria-controls="search-form" title="Mostrar buscador" aria-label="Mostrar buscador">Buscar</button>
+      <button class="pill pill--dark search-toggle" type="button" aria-expanded="false" aria-controls="search-form" title="Buscar productos" aria-label="Buscar productos">Buscar</button>
     </div>
     <form class="search" id="search-form" role="search" action="shop.html" method="get">
       <label class="search__label" for="search-input">Buscar productos</label>
@@ -84,10 +84,10 @@
             <p class="form__error" id="login-password-error"></p>
           </div>
             <div class="form__actions">
-              <button class="button button--ghost" type="button" data-target="register" title="Crear una cuenta nueva" aria-label="Crear una cuenta nueva">Crear cuenta</button>
-              <button class="button" type="submit" title="Iniciar sesión" aria-label="Iniciar sesión">Siguiente</button>
+              <button class="button button--ghost" type="button" data-target="register" title="Crear cuenta nueva" aria-label="Crear cuenta nueva">Crear cuenta</button>
+              <button class="button" type="submit" title="Siguiente: iniciar sesión" aria-label="Siguiente: iniciar sesión">Siguiente</button>
             </div>
-            <button class="auth__link" type="button" data-target="recover" title="Recuperar mi contraseña" aria-label="Recuperar mi contraseña">Olvidé mi contraseña</button>
+            <button class="auth__link" type="button" data-target="recover" title="Olvidé mi contraseña: recuperarla por correo" aria-label="Olvidé mi contraseña: recuperarla por correo">Olvidé mi contraseña</button>
             <p class="form__status" role="status" aria-live="polite"></p>
           </form>
         </div>
@@ -110,8 +110,8 @@
             <p class="form__error" id="register-password-error"></p>
           </div>
             <div class="form__actions">
-              <button class="button button--ghost" type="button" data-target="login" title="Volver a iniciar sesión" aria-label="Volver a iniciar sesión">Ya tengo cuenta</button>
-              <button class="button" type="submit" title="Crear la cuenta" aria-label="Crear la cuenta">Crear cuenta</button>
+              <button class="button button--ghost" type="button" data-target="login" title="Ya tengo cuenta: volver a iniciar sesión" aria-label="Ya tengo cuenta: volver a iniciar sesión">Ya tengo cuenta</button>
+              <button class="button" type="submit" title="Crear cuenta con estos datos" aria-label="Crear cuenta con estos datos">Crear cuenta</button>
             </div>
             <p class="form__status" role="status" aria-live="polite"></p>
           </form>
@@ -166,7 +166,7 @@
     <p class="cart__empty">Tu carrito está vacío. ¡Descubre nuestras novedades!</p>
     <ul class="cart__list"></ul>
     <p class="cart__total">Total: <span class="cart__total-value">$0</span></p>
-    <button class="button cart__checkout" type="button" title="Finalizar la compra" aria-label="Finalizar la compra">Finalizar compra</button>
+    <button class="button cart__checkout" type="button" title="Finalizar compra" aria-label="Finalizar compra">Finalizar compra</button>
     <p class="cart__message" role="status" aria-live="polite"></p>
   </div>
 </body>

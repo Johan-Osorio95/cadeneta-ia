@@ -57,7 +57,7 @@
       <button class="pill pill--dark cart-toggle" type="button" aria-expanded="false" aria-controls="cart-panel" title="Abrir carrito" aria-label="Abrir carrito (0 productos)">
         Carrito <span class="cart-toggle__count" aria-hidden="true">0</span>
       </button>
-      <button class="pill pill--dark search-toggle" type="button" aria-expanded="false" aria-controls="search-form" title="Mostrar buscador" aria-label="Mostrar buscador">Buscar</button>
+      <button class="pill pill--dark search-toggle" type="button" aria-expanded="false" aria-controls="search-form" title="Buscar productos" aria-label="Buscar productos">Buscar</button>
     </div>
     <form class="search" id="search-form" role="search" action="shop.html" method="get">
       <label class="search__label" for="search-input">Buscar productos</label>
@@ -78,7 +78,7 @@
         <a class="pill pill--pink hero__cta" href="shop.html" title="Ir a la tienda">Ver la tienda</a>
       </div>
 
-      <button class="hero__pause" type="button" aria-pressed="false" title="Pausar el vídeo" aria-label="Pausar el vídeo">Pausar vídeo</button>
+      <button class="hero__pause" type="button" aria-pressed="false" title="Pausar vídeo de portada" aria-label="Pausar vídeo de portada">Pausar vídeo</button>
     </section>
 
     <section class="news" aria-labelledby="news-title">
@@ -86,7 +86,7 @@
       <div class="carousel">
 
         <button class="carousel__control carousel__control--prev" type="button" title="Ver novedades anteriores" aria-label="Ver novedades anteriores">‹</button>
-        <ul class="carousel__track">
+        <ul class="carousel__track" aria-label="Productos nuevos">
           <li class="carousel__item">
             <article class="product-card" data-id="amigurumi-martian" data-name="Amigurumi: Marciano" data-price="65000">
               <div class="product-card__label">
@@ -242,7 +242,7 @@
     <p class="cart__empty">Tu carrito está vacío. ¡Descubre nuestras novedades!</p>
     <ul class="cart__list"></ul>
     <p class="cart__total">Total: <span class="cart__total-value">$0</span></p>
-    <button class="button cart__checkout" type="button" title="Finalizar la compra" aria-label="Finalizar la compra">Finalizar compra</button>
+    <button class="button cart__checkout" type="button" title="Finalizar compra" aria-label="Finalizar compra">Finalizar compra</button>
     <p class="cart__message" role="status" aria-live="polite"></p>
   </div>
 </body>

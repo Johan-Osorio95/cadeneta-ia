@@ -79,8 +79,8 @@ function searchToggleHandler() {
   isSearchOpen = !isSearchOpen;
   header.classList.toggle("header--search-open", isSearchOpen);
   searchToggle.setAttribute("aria-expanded", String(isSearchOpen));
-  searchToggle.setAttribute("aria-label", isSearchOpen ? "Ocultar buscador" : "Mostrar buscador");
-  searchToggle.setAttribute("title", isSearchOpen ? "Ocultar buscador" : "Mostrar buscador");
+  searchToggle.setAttribute("aria-label", isSearchOpen ? "Buscar: ocultar buscador" : "Buscar productos");
+  searchToggle.setAttribute("title", isSearchOpen ? "Buscar: ocultar buscador" : "Buscar productos");
 
   if (isSearchOpen) {
     searchInput.focus();
@@ -104,8 +104,8 @@ function videoPauseHandler() {
   const label = isVideoPaused ? "Reproducir vídeo" : "Pausar vídeo";
   heroPauseButton.textContent = label;
   heroPauseButton.setAttribute("aria-pressed", String(isVideoPaused));
-  heroPauseButton.setAttribute("aria-label", label);
-  heroPauseButton.setAttribute("title", label);
+  heroPauseButton.setAttribute("aria-label", `${label} de portada`);
+  heroPauseButton.setAttribute("title", `${label} de portada`);
 }
 
 /* --- Carrusel de novedades --- */
