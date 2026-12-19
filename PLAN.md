@@ -15,7 +15,7 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
 
 | Fase | Rama | Estado |
 |------|------|--------|
-| 0. Gobernanza y estructura del repositorio | `ia/gobernanza` | 🔄 En revisión por la alumna |
+| 0. Gobernanza y estructura del repositorio | `ia/gobernanza` | ✅ |
 | 1. Estructura base de las 5 páginas | `ia/estructura-base` | ⬜ |
 | 2. Maquetación y responsive | `ia/maquetacion-paginas` | ⬜ |
 | 3. Menú móvil, carrusel y tabs | `ia/menu-movil-y-tabs` | ⬜ |
@@ -33,7 +33,7 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
 - ✅ `AGENTS.md`, `SKILLS.md`, `GIT.md`, `PLAN.md`, `README.md`.
 - ✅ Capturas del Figma de la PEC 3 en `docs/figma/` e imágenes originales extraídas.
 - ✅ Paleta ajustada a los colores del Figma.
-- 🔄 Revisión y aprobación del plan por la alumna.
+- ✅ Revisión y aprobación del plan por la alumna.
 - ⬜ Conectar con el repositorio de GitHub y hacer el primer `push`.
 
 ## Fase 1 · Estructura — `ia/estructura-base`
@@ -48,8 +48,8 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
 - ⬜ `css/style.css` con las 9 secciones comentadas, variables `:root` y reset.
 - ⬜ `js/main.js` con los 4 bloques comentados.
 - ⬜ Optimizar las fotos de producto de `img/_originals/` a `.webp` + `.jpg` (máx. 800 px).
-- ⬜ Alojar la tipografía en `fonts/` (`.woff2`) con `@font-face`.
-- ⬜ Preparar el vídeo del hero (`.webm` + `.mp4`) y su póster.
+- ⬜ Alojar Pompiere en `fonts/` (`.woff2`) con `@font-face`.
+- ⬜ Añadir el vídeo del hero (`.webm` + `.mp4`, ya montado en `video/_originals/`) y su póster.
 
 ## Fase 2 · Maquetación — `ia/maquetacion-paginas`
 - ⬜ `index.html`: hero con vídeo y `<h1>`; sección NOVEDADES con 6 tarjetas (`<article>`,
@@ -111,19 +111,19 @@ Capturas exportadas en `docs/figma/` (`home.jpg`, `shop.jpg`, `orders.jpg`, `ser
   (volver arriba).
 - **Footer azul:** «Cadeneta» a la izquierda, «2026 - Todos los derechos reservados» en el
   centro, enlaces y redes en dos columnas a la derecha.
-- **Tipografía** condensada y fina (en el PDF aparece como «FigmaGlyphs», no se puede saber su
-  nombre). Propuesta: *Pathway Gothic One* (licencia OFL) **alojada en el propio repositorio**
-  (`fonts/`), para no depender de un CDN.
+- **Tipografía:** Pompiere, condensada y fina, alojada en el propio repositorio (`fonts/`).
 
-### Diferencias entre el Figma y el enunciado (a decidir)
+### Diferencias entre el Figma y el enunciado (decididas por la alumna el 2026-12-19)
 
-| Punto | Figma PEC 3 | Enunciado PEC 6 | Propuesta |
-|-------|-------------|-----------------|-----------|
-| Hero de Inicio | Imagen fija | `<video>` | Vídeo corto montado con las fotos del banner, con la imagen como `poster`. |
+| Punto | Figma PEC 3 | Enunciado PEC 6 | Decisión ✅ |
+|-------|-------------|-----------------|------------|
+| Hero de Inicio | Imagen fija | `<video>` | Vídeo de 15 s montado con las fotos del proyecto (`hero-crochet.webm` + `.mp4`), con póster. |
 | Buscar | Botón | `input type="search"` + botón | Píldora «Buscar» que despliega el campo de búsqueda. |
-| Etiqueta del enlace a service.html | «Servicio» (y «Contacto» en su propia página) | «Servicio» | «Servicio» en las 5 páginas. |
+| Enlace a service.html | «Servicio» / «Contacto» | «Servicio» | «Servicio» en las 5 páginas. |
 | Tienda | 3 secciones fijas | Tabs Todos/Bolsos/Blusas/Accesorios | Tabs que filtran esas 3 secciones. |
-| Categoría de Minibolso gato y Bolso Halloween | En «Blusas» | — | Moverlos a «Bolsos». |
+| Minibolso gato y Bolso Halloween | En «Blusas» | — | Se mueven a «Bolsos». |
+| Tipografía | No identificable en el PDF | — | **Pompiere** (OFL), alojada en `fonts/pompiere-regular.woff2`. |
+| Precios | «Valor: $» sin cifra | — | Precios de ejemplo propuestos por la IA (marcados en el README). |
 
 ## Inventario de contenido
 
@@ -144,8 +144,8 @@ Originales en `img/_originals/` (ignorada por Git); en `ia/estructura-base` se e
 | Bolso marrón suave | Tienda · Bolsos | `bag-soft-brown` |
 | Bolso café | Tienda · Bolsos | `bag-coffee` |
 | Blusa Grinch | Tienda · Blusas | `blouse-grinch` |
-| Minibolso gato | Tienda · Blusas (propuesta: Bolsos) | `mini-bag-cat` |
-| Bolso Halloween | Tienda · Blusas (propuesta: Bolsos) | `bag-halloween` |
+| Minibolso gato | Tienda · Bolsos | `mini-bag-cat` |
+| Bolso Halloween | Tienda · Bolsos | `bag-halloween` |
 | Amigurumi Spider-Man | Tienda · Accesorios | `amigurumi-spiderman` |
 | Guantes cortos | Tienda · Accesorios | `gloves-short` |
 | Amigurumi Cuervo | Tienda · Accesorios | `amigurumi-crow` |
@@ -157,8 +157,7 @@ Originales en `img/_originals/` (ignorada por Git); en `ia/estructura-base` se e
 | Banner Inicio / Tienda / Servicio | — | `hero-home`, `hero-shop`, `hero-service` |
 
 ### Precios
-En el Figma aparece «Valor: $» sin cifra. ⬜ Pendiente: precios reales (si no, la IA propone
-precios de ejemplo y se marcan como tales en el README).
+En el Figma aparece «Valor: $» sin cifra. ✅ Decisión: precios de ejemplo propuestos por la IA.
 
 ---
 
@@ -178,3 +177,5 @@ precios de ejemplo y se marcan como tales en el README).
 | 2026-12-19 | `main` | Claude (Maquetador) | `chore:` inicializa el repositorio. |
 | 2026-12-19 | `ia/gobernanza` | Claude (Maquetador) | `ia:` crea estructura de carpetas, `.gitignore`, `.gitattributes` y archivos de gobernanza. Propone el plan por ramas. |
 | 2026-12-19 | `ia/gobernanza` | Claude (Maquetador) | `ia:` añade las capturas del Figma de la PEC 3, extrae las 20 fotos de producto y los 3 banners, y ajusta la paleta y el plan al diseño. |
+| 2026-12-19 | `ia/gobernanza` | Jeidy | Aprueba el plan y decide: Pompiere, vídeo con fotos, «Servicio», bolsos en «Bolsos», precios de ejemplo. |
+| 2026-12-19 | `main` | Claude | `merge:` integra `ia/gobernanza` tras la aprobación. |
