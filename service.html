@@ -70,6 +70,72 @@
       </picture>
       <h1 class="banner__title" id="service-title">Comunícate con nosotros</h1>
     </section>
+
+    <section class="quick-access" aria-labelledby="quick-title">
+      <h2 class="section-title" id="quick-title">Acceso rápido</h2>
+      <p class="quick-access__text">Si te quieres comunicar por medio de la página, inicia sesión y verás tus mensajes y pedidos en un solo lugar.</p>
+      <a class="pill pill--dark" href="account.html" title="Ir a iniciar sesión">Iniciar sesión</a>
+    </section>
+
+    <div class="contact">
+      <section class="contact__form-area" aria-labelledby="form-title">
+        <h2 class="section-title contact__title" id="form-title">¿Tienes dudas?</h2>
+        <form class="form contact-form" method="post" action="#" enctype="multipart/form-data" novalidate>
+          <div class="form__row">
+          <div class="form__field">
+            <label class="form__label" for="contact-name">Nombre</label>
+            <input class="form__input" id="contact-name" type="text" name="name" autocomplete="given-name" required>
+            <p class="form__error" id="contact-name-error"></p>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="contact-surname">Apellido</label>
+            <input class="form__input" id="contact-surname" type="text" name="surname" autocomplete="family-name" required>
+            <p class="form__error" id="contact-surname-error"></p>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="contact-email">Correo</label>
+            <input class="form__input" id="contact-email" type="email" name="email" autocomplete="email" required>
+            <p class="form__error" id="contact-email-error"></p>
+          </div>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="contact-message">Mensaje</label>
+        <textarea class="form__input form__textarea" id="contact-message" name="message" required></textarea>
+            <p class="form__error" id="contact-message-error"></p>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="contact-file">Adjunta una foto (opcional)</label>
+            <input class="form__input form__file" id="contact-file" type="file" name="attachment" accept="image/*">
+          </div>
+          <div class="form__actions">
+            <a class="button button--ghost" href="account.html" title="Ir a iniciar sesión">Iniciar sesión</a>
+            <button class="button" type="submit" title="Enviar mensaje" aria-label="Enviar mensaje">Enviar mensaje</button>
+          </div>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="contact__info" aria-labelledby="info-title">
+        <h2 class="section-title contact__title" id="info-title">Datos de contacto</h2>
+        <p class="contact__phone">Teléfono: <a class="contact__link" href="tel:+573001234567" title="Llamar a Cadeneta">+57 300 123 4567</a></p>
+        <p class="contact__mail">Correo: <a class="contact__link" href="mailto:hola@cadeneta.example" title="Escribir un correo a Cadeneta">hola@cadeneta.example</a></p>
+        <ul class="contact__social">
+          <li><a class="button button--ghost" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" title="Instagram de Cadeneta (se abre en una pestaña nueva)">Instagram</a></li>
+          <li><a class="button button--ghost" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" title="Facebook de Cadeneta (se abre en una pestaña nueva)">Facebook</a></li>
+          <li><a class="button button--ghost" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" title="YouTube de Cadeneta (se abre en una pestaña nueva)">YouTube</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="location" id="location" aria-labelledby="location-title">
+      <h2 class="section-title" id="location-title">Ubicación</h2>
+      <p class="location__text">Nuestro taller está en Cali, Colombia. Visítanos de lunes a sábado, de 9:00 a 18:00.</p>
+      <iframe class="location__map" src="https://www.google.com/maps?q=Cali,+Colombia&amp;output=embed" title="Mapa con la ubicación del taller de Cadeneta en Cali, Colombia" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <a class="scroll-down" href="#site-footer" title="Bajar al pie de página" aria-label="Bajar al pie de página">
+      <svg class="scroll-down__arrow" viewBox="0 0 40 24" aria-hidden="true" focusable="false"><path d="M0 0h40L20 24Z"/></svg>
+    </a>
   </main>
 
   <footer class="footer" id="site-footer">

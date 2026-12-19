@@ -535,9 +535,383 @@ h4 {
   text-align: center;
 }
 
+/* --- 6.3 Tarjeta de producto --- */
+.product-card {
+  display: grid;
+  gap: var(--space-m);
+  justify-items: center;
+}
+
+.product-card__label {
+  display: grid;
+  gap: var(--space-xs);
+  width: min(100%, 18rem);
+  padding: var(--space-s) var(--space-s) var(--space-s);
+  background: var(--color-pink);
+  text-align: center;
+}
+
+.product-card__title {
+  font-size: var(--fs-m);
+}
+
+.product-card__price {
+  font-family: var(--font-display);
+  font-size: var(--fs-m);
+}
+
+.product-card__actions {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-s);
+}
+
+.product-card__button {
+  min-height: 2.5rem;
+  padding: var(--space-xs) var(--space-m);
+}
+
+.product-card__media {
+  width: 100%;
+}
+
+.product-card__media-img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+/* --- 6.4 Carrusel de novedades (scroll-snap) --- */
+.main > .news {
+  width: 100%;
+}
+
+.carousel {
+  position: relative;
+  padding: var(--space-xl) 0;
+  background: var(--color-band);
+}
+
+.carousel__track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 85%;
+  gap: var(--space-l);
+  padding: 0 var(--space-m) var(--space-m);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 var(--space-m);
+}
+
+.carousel__item {
+  scroll-snap-align: start;
+}
+
+/* --- 6.5 Sobre nosotros --- */
+.about__grid {
+  display: grid;
+  gap: var(--space-l);
+}
+
+.about__card {
+  padding: var(--space-l);
+  border-radius: var(--radius-m);
+  background: var(--color-header);
+}
+
+.about__heading {
+  margin: 0 0 var(--space-s);
+  font-size: var(--fs-l);
+}
+
+/* --- 6.6 Tabs de la tienda --- */
+.catalog__intro {
+  margin: 0 auto var(--space-l);
+  max-width: 50ch;
+  text-align: center;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-s);
+  margin: 0 0 var(--space-m);
+}
+
+.tabs__tab {
+  min-height: 2.75rem;
+  padding: var(--space-xs) var(--space-l);
+  border: 0.0625rem solid var(--color-text);
+  border-radius: var(--radius-pill);
+  background: var(--color-band);
+  box-shadow: var(--shadow-pill);
+  font-family: var(--font-display);
+  font-size: var(--fs-m);
+}
+
+.catalog__status {
+  min-height: 1.6em;
+  text-align: center;
+}
+
+/* --- 6.7 Catálogo en CSS Grid --- */
+.catalog__panel {
+  display: grid;
+  gap: var(--space-xl);
+}
+
+.catalog__title {
+  margin: 0 0 var(--space-m);
+  font-size: var(--fs-xl);
+}
+
+.catalog__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: var(--space-l);
+  padding: var(--space-l) var(--space-m);
+  background: var(--color-band);
+}
+
+/* --- 6.8 Pedidos --- */
+.orders__intro {
+  margin: 0 auto var(--space-l);
+  max-width: 55ch;
+  text-align: center;
+}
+
+.orders__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: var(--space-l);
+}
+
+.order-card {
+  display: grid;
+  justify-items: center;
+}
+
+.order-card__media {
+  width: 100%;
+}
+
+.order-card__media-img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-l);
+}
+
+.order-card__label {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-xs);
+  width: 88%;
+  margin: calc(var(--space-s) * -1) 0 0;
+  padding: var(--space-m);
+  border-radius: 0 0 var(--radius-l) var(--radius-l);
+  background: var(--color-pink);
+  text-align: center;
+}
+
+.order-card__title {
+  font-size: var(--fs-l);
+}
+
+.order-card__meta {
+  font-size: var(--fs-xs);
+}
+
+.order-card__button {
+  padding: var(--space-xs) var(--space-m);
+  border: 0.0625rem solid var(--color-text);
+  background: var(--color-band);
+  box-shadow: var(--shadow-pill);
+  font-family: var(--font-display);
+  font-size: var(--fs-m);
+}
+
+.help {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-m);
+  text-align: center;
+}
+
+/* --- 6.9 Formularios --- */
+.form {
+  display: grid;
+  gap: var(--space-m);
+}
+
+.form__row {
+  display: grid;
+  gap: var(--space-m);
+}
+
+.form__field {
+  display: grid;
+  gap: var(--space-xs);
+}
+
+.form__label {
+  font-family: var(--font-display);
+  font-size: var(--fs-l);
+  line-height: 1.1;
+}
+
+.form__input {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: var(--space-s) var(--space-m);
+  border: 0.0625rem solid var(--color-text);
+  background: var(--color-white);
+  box-shadow: var(--shadow-pill);
+}
+
+.form__textarea {
+  min-height: 10rem;
+  resize: vertical;
+}
+
+.form__file {
+  padding: var(--space-s);
+}
+
+.form__error {
+  min-height: 1.4em;
+  color: var(--color-error);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+}
+
+.form__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-m);
+}
+
+.form__status {
+  min-height: 1.6em;
+  font-weight: 600;
+}
+
+/* --- 6.10 Contacto --- */
+.quick-access {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-m);
+  text-align: center;
+}
+
+.contact {
+  display: grid;
+  gap: var(--space-xl);
+}
+
+.contact__title {
+  text-align: left;
+}
+
+.contact__form-area .form,
+.contact__info {
+  padding: var(--space-l);
+  background: var(--color-band);
+}
+
+.contact__info {
+  display: grid;
+  align-content: start;
+  gap: var(--space-m);
+}
+
+.contact__phone,
+.contact__mail {
+  padding: var(--space-s) var(--space-m);
+  border: 0.0625rem solid var(--color-text);
+  background: var(--color-white);
+  box-shadow: var(--shadow-pill);
+  font-family: var(--font-display);
+  font-size: var(--fs-m);
+  overflow-wrap: anywhere;
+}
+
+.contact__social {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-m);
+}
+
+.location {
+  display: grid;
+  gap: var(--space-m);
+  text-align: center;
+}
+
+.location__map {
+  width: 100%;
+  height: 22rem;
+  border: 0.0625rem solid var(--color-text);
+}
+
+/* --- 6.11 Cuenta de usuario --- */
+.auth {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-l);
+  padding: var(--space-xl) 0 0;
+}
+
+.auth__title {
+  font-size: var(--fs-xxl);
+  text-transform: uppercase;
+}
+
+.auth__box {
+  width: min(100%, 42rem);
+  padding: var(--space-xl) var(--space-l);
+  background: var(--color-band);
+}
+
+.auth__view {
+  display: none;
+}
+
+.auth__link {
+  justify-self: center;
+  border: 0;
+  background: none;
+  font-family: var(--font-display);
+  font-size: var(--fs-m);
+  text-decoration: underline;
+  text-transform: uppercase;
+}
+
+.auth__help {
+  font-size: var(--fs-s);
+}
+
 /* ==========================================================================
    7. PÁGINAS
    ========================================================================== */
+
+.page--orders .main > .orders {
+  padding: var(--space-xl) var(--space-m);
+  background: var(--color-band);
+}
+
+.orders__title {
+  margin: 0 0 var(--space-m);
+  font-size: var(--fs-xxl);
+  text-align: center;
+}
+
+.page--service .banner__media-img {
+  object-position: center 40%;
+}
 
 /* ==========================================================================
    8. ESTADOS
@@ -546,6 +920,10 @@ h4 {
 /* Página activa en la navegación */
 .pill--active {
   pointer-events: none;
+}
+
+.auth__view--active {
+  display: block;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -581,6 +959,22 @@ h4 {
     text-align: left;
   }
 
+  .carousel__track {
+    grid-auto-columns: calc((100% - var(--space-l)) / 2);
+    padding: 0 var(--space-xl) var(--space-m);
+  }
+
+  .about__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .form__row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .auth__box {
+    padding: var(--space-xl) var(--space-xxl);
+  }
 }
 
 /* --- Escritorio (≥ 64em / 1024 px) --- */
@@ -638,4 +1032,17 @@ h4 {
     padding: var(--space-xl) var(--space-xxl);
   }
 
+  .carousel__track {
+    grid-auto-columns: calc((100% - var(--space-l) * 2) / 3);
+    padding: 0 var(--space-xxl) var(--space-m);
+  }
+
+  .contact {
+    grid-template-columns: 2fr 1fr;
+    align-items: start;
+  }
+
+  .contact__info {
+    margin: 3.5rem 0 0;
+  }
 }

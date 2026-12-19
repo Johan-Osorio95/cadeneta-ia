@@ -70,6 +70,319 @@
       </picture>
       <h1 class="banner__title" id="shop-title">Tienda</h1>
     </section>
+
+    <section class="catalog" aria-labelledby="catalog-title">
+      <h2 class="section-title catalog__heading" id="catalog-title">Catálogo de tejidos</h2>
+      <p class="catalog__intro">Filtra por categoría o usa el buscador para encontrar tu próxima pieza favorita.</p>
+      <div class="tabs" role="tablist" aria-label="Categorías de productos">
+        <button class="tabs__tab tabs__tab--active" type="button" role="tab" id="tab-all" aria-selected="true" aria-controls="catalog-panel" data-filter="all" title="Mostrar todos">Todos</button>
+        <button class="tabs__tab" type="button" role="tab" id="tab-bags" aria-selected="false" aria-controls="catalog-panel" data-filter="bags" tabindex="-1" title="Mostrar bolsos">Bolsos</button>
+        <button class="tabs__tab" type="button" role="tab" id="tab-blouses" aria-selected="false" aria-controls="catalog-panel" data-filter="blouses" tabindex="-1" title="Mostrar blusas">Blusas</button>
+        <button class="tabs__tab" type="button" role="tab" id="tab-accessories" aria-selected="false" aria-controls="catalog-panel" data-filter="accessories" tabindex="-1" title="Mostrar accesorios">Accesorios</button>
+      </div>
+      <p class="catalog__status" role="status" aria-live="polite"></p>
+      <div class="catalog__panel" id="catalog-panel" role="tabpanel" aria-labelledby="tab-all">
+        <section class="catalog__group" data-category="bags" aria-labelledby="group-bags">
+          <h3 class="catalog__title" id="group-bags">Bolsos</h3>
+          <div class="catalog__grid">
+          <article class="product-card" data-id="bag-white" data-name="Bolso blanco" data-price="110000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Bolso blanco</h4>
+              <p class="product-card__price">Valor: $110.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Bolso blanco al carrito" aria-label="Añadir Bolso blanco al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Bolso blanco" aria-label="Comprar Bolso blanco">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/bag-white.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/bag-white.jpg" alt="Bolso bandolera blanco de macramé con flecos y correa trenzada" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="bag-soft-brown" data-name="Bolso marrón suave" data-price="140000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Bolso marrón suave</h4>
+              <p class="product-card__price">Valor: $140.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Bolso marrón suave al carrito" aria-label="Añadir Bolso marrón suave al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Bolso marrón suave" aria-label="Comprar Bolso marrón suave">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/bag-soft-brown.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/bag-soft-brown.jpg" alt="Bolso fruncido marrón claro de crochet con cadena dorada" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="bag-coffee" data-name="Bolso café" data-price="150000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Bolso café</h4>
+              <p class="product-card__price">Valor: $150.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Bolso café al carrito" aria-label="Añadir Bolso café al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Bolso café" aria-label="Comprar Bolso café">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/bag-coffee.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/bag-coffee.jpg" alt="Bolso tipo saco color café con manchas verdes, flor tejida y borla" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="mini-bag-cat" data-name="Minibolso gato" data-price="85000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Minibolso gato</h4>
+              <p class="product-card__price">Valor: $85.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Minibolso gato al carrito" aria-label="Añadir Minibolso gato al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Minibolso gato" aria-label="Comprar Minibolso gato">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/mini-bag-cat.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/mini-bag-cat.jpg" alt="Minibolso naranja y negro de crochet con la cara de un gato negro y un murciélago" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="bag-halloween" data-name="Bolso Halloween" data-price="130000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Bolso Halloween</h4>
+              <p class="product-card__price">Valor: $130.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Bolso Halloween al carrito" aria-label="Añadir Bolso Halloween al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Bolso Halloween" aria-label="Comprar Bolso Halloween">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/bag-halloween.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/bag-halloween.jpg" alt="Bolso negro de crochet con solapa naranja de calabaza sonriente y un fantasma de llavero" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="bag-dark-pink" data-name="Bolso rosa oscuro" data-price="120000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Bolso rosa oscuro</h4>
+              <p class="product-card__price">Valor: $120.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Bolso rosa oscuro al carrito" aria-label="Añadir Bolso rosa oscuro al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Bolso rosa oscuro" aria-label="Comprar Bolso rosa oscuro">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/bag-dark-pink.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/bag-dark-pink.jpg" alt="Bolso de mano rosa oscuro tejido con puntos de piña en relieve y cadena plateada" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="bag-green" data-name="Bolso verde viche" data-price="120000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Bolso verde viche</h4>
+              <p class="product-card__price">Valor: $120.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Bolso verde viche al carrito" aria-label="Añadir Bolso verde viche al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Bolso verde viche" aria-label="Comprar Bolso verde viche">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/bag-green.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/bag-green.jpg" alt="Bolso de mano verde agua tejido con puntos de piña en relieve, junto a una piedra" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="bag-light-pink" data-name="Bolso rosa claro" data-price="135000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Bolso rosa claro</h4>
+              <p class="product-card__price">Valor: $135.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Bolso rosa claro al carrito" aria-label="Añadir Bolso rosa claro al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Bolso rosa claro" aria-label="Comprar Bolso rosa claro">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/bag-light-pink.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/bag-light-pink.jpg" alt="Bolso rectangular rosa claro de crochet con borla y cadena dorada sobre una mesa de madera" loading="lazy">
+            </picture>
+          </article>
+          </div>
+        </section>
+        <section class="catalog__group" data-category="blouses" aria-labelledby="group-blouses">
+          <h3 class="catalog__title" id="group-blouses">Blusas</h3>
+          <div class="catalog__grid">
+          <article class="product-card" data-id="blouse-grinch" data-name="Blusa Grinch" data-price="95000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Blusa Grinch</h4>
+              <p class="product-card__price">Valor: $95.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Blusa Grinch al carrito" aria-label="Añadir Blusa Grinch al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Blusa Grinch" aria-label="Comprar Blusa Grinch">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/blouse-grinch.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/blouse-grinch.jpg" alt="Top de crochet verde lima con la cara del Grinch bordada en cada copa" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="sweater-fuchsia-black" data-name="Suéter fucsia y negro" data-price="180000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Suéter fucsia y negro</h4>
+              <p class="product-card__price">Valor: $180.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Suéter fucsia y negro al carrito" aria-label="Añadir Suéter fucsia y negro al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Suéter fucsia y negro" aria-label="Comprar Suéter fucsia y negro">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/sweater-fuchsia-black.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/sweater-fuchsia-black.jpg" alt="Mujer con un cárdigan largo de crochet con rayas en zigzag fucsia y negras" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="sweater-jack" data-name="Saco de Jack" data-price="210000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Saco de Jack</h4>
+              <p class="product-card__price">Valor: $210.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Saco de Jack al carrito" aria-label="Añadir Saco de Jack al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Saco de Jack" aria-label="Comprar Saco de Jack">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/sweater-jack.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/sweater-jack.jpg" alt="Suéter de punto gris y negro con la cara de calavera de Jack y mangas a rayas" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="coat-spooky" data-name="Traje de espanto" data-price="260000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Traje de espanto</h4>
+              <p class="product-card__price">Valor: $260.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Traje de espanto al carrito" aria-label="Añadir Traje de espanto al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Traje de espanto" aria-label="Comprar Traje de espanto">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/coat-spooky.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/coat-spooky.jpg" alt="Abrigo largo de crochet con capucha en tonos beige y negro, con costuras de estilo terrorífico" loading="lazy">
+            </picture>
+          </article>
+          </div>
+        </section>
+        <section class="catalog__group" data-category="accessories" aria-labelledby="group-accessories">
+          <h3 class="catalog__title" id="group-accessories">Accesorios</h3>
+          <div class="catalog__grid">
+          <article class="product-card" data-id="amigurumi-spiderman" data-name="Amigurumi Spider-Man" data-price="75000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Amigurumi Spider-Man</h4>
+              <p class="product-card__price">Valor: $75.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Amigurumi Spider-Man al carrito" aria-label="Añadir Amigurumi Spider-Man al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Amigurumi Spider-Man" aria-label="Comprar Amigurumi Spider-Man">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/amigurumi-spiderman.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/amigurumi-spiderman.jpg" alt="Amigurumi de Spider-Man negro y rojo con capucha, sostenido con las manos" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="gloves-short" data-name="Guantes cortos" data-price="45000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Guantes cortos</h4>
+              <p class="product-card__price">Valor: $45.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Guantes cortos al carrito" aria-label="Añadir Guantes cortos al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Guantes cortos" aria-label="Comprar Guantes cortos">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/gloves-short.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/gloves-short.jpg" alt="Guantes cortos sin dedos negros de crochet con una calavera blanca en cada uno" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="amigurumi-crow" data-name="Amigurumi Cuervo" data-price="40000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Amigurumi Cuervo</h4>
+              <p class="product-card__price">Valor: $40.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Amigurumi Cuervo al carrito" aria-label="Añadir Amigurumi Cuervo al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Amigurumi Cuervo" aria-label="Comprar Amigurumi Cuervo">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/amigurumi-crow.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/amigurumi-crow.jpg" alt="Llavero amigurumi de un cuervo negro sobre la palma de una mano" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="amigurumi-martian" data-name="Amigurumi: Marciano" data-price="65000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Amigurumi: Marciano</h4>
+              <p class="product-card__price">Valor: $65.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Amigurumi: Marciano al carrito" aria-label="Añadir Amigurumi: Marciano al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Amigurumi: Marciano" aria-label="Comprar Amigurumi: Marciano">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/amigurumi-martian.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/amigurumi-martian.jpg" alt="Amigurumi de un marciano verde de ojos grandes y negros, tejido a crochet, sobre una manta de punto gris" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="amigurumi-toothless" data-name="Amigurumi Chimuelo" data-price="70000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Amigurumi Chimuelo</h4>
+              <p class="product-card__price">Valor: $70.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Amigurumi Chimuelo al carrito" aria-label="Añadir Amigurumi Chimuelo al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Amigurumi Chimuelo" aria-label="Comprar Amigurumi Chimuelo">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/amigurumi-toothless.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/amigurumi-toothless.jpg" alt="Amigurumi negro del dragón Chimuelo con las alas abiertas, sobre la palma de una mano" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="amigurumi-terror" data-name="Amigurumi Terror" data-price="80000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Amigurumi Terror</h4>
+              <p class="product-card__price">Valor: $80.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Amigurumi Terror al carrito" aria-label="Añadir Amigurumi Terror al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Amigurumi Terror" aria-label="Comprar Amigurumi Terror">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/amigurumi-terror.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/amigurumi-terror.jpg" alt="Amigurumi de dos cabezas, conejo blanco y oso verde agua, con costuras de estilo terrorífico" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="scarf-cat" data-name="Bufanda de gato" data-price="90000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Bufanda de gato</h4>
+              <p class="product-card__price">Valor: $90.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Bufanda de gato al carrito" aria-label="Añadir Bufanda de gato al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Bufanda de gato" aria-label="Comprar Bufanda de gato">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/scarf-cat.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/scarf-cat.jpg" alt="Mujer con una bufanda gris de crochet con forma de gato y cola a rayas" loading="lazy">
+            </picture>
+          </article>
+          <article class="product-card" data-id="hats-couple" data-name="Gorros de pareja" data-price="110000">
+            <div class="product-card__label">
+              <h4 class="product-card__title">Gorros de pareja</h4>
+              <p class="product-card__price">Valor: $110.000</p>
+              <div class="product-card__actions">
+                <button class="pill pill--light product-card__button" type="button" data-action="add" title="Añadir Gorros de pareja al carrito" aria-label="Añadir Gorros de pareja al carrito">Carrito</button>
+                <button class="pill pill--light product-card__button" type="button" data-action="buy" title="Comprar Gorros de pareja" aria-label="Comprar Gorros de pareja">Comprar</button>
+              </div>
+            </div>
+            <picture class="product-card__media">
+              <source srcset="img/products/hats-couple.webp" type="image/webp">
+              <img class="product-card__media-img" src="img/products/hats-couple.jpg" alt="Dos gorros de crochet de Halloween, uno naranja con orejas de gato y otro morado con cara de calavera" loading="lazy">
+            </picture>
+          </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <a class="scroll-down" href="#site-footer" title="Bajar al pie de página" aria-label="Bajar al pie de página">
+      <svg class="scroll-down__arrow" viewBox="0 0 40 24" aria-hidden="true" focusable="false"><path d="M0 0h40L20 24Z"/></svg>
+    </a>
   </main>
 
   <footer class="footer" id="site-footer">
