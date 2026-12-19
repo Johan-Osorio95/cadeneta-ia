@@ -31,6 +31,7 @@ cadeneta-ia/
 ├── img/products/        ← fotos de producto (.webp + .jpg)
 ├── img/hero/            ← póster del vídeo
 ├── video/               ← vídeo del hero (.webm + .mp4)
+├── fonts/               ← tipografía alojada en local (.woff2)
 ├── docs/figma/          ← capturas del diseño de la PEC 3
 ├── docs/screenshots/    ← capturas para la comparación con el proyecto manual
 └── README.md  PLAN.md  AGENTS.md  SKILLS.md  GIT.md  .gitignore  .gitattributes
@@ -99,7 +100,7 @@ La **alumna** revisa, adapta y decide el resultado final de cada rama antes del 
 
 | Rama | Agente | Herramienta | Qué generó | Revisión manual |
 |------|--------|-------------|------------|-----------------|
-| `ia/gobernanza` | Maquetador | Claude (Claude Code) | Estructura de carpetas, `.gitignore`, `.gitattributes`, `AGENTS.md`, `SKILLS.md`, `GIT.md`, `PLAN.md`, `README.md`. | ⬜ Pendiente de revisión |
+| `ia/gobernanza` | Maquetador | Claude (Claude Code) | Estructura de carpetas, `.gitignore`, `.gitattributes`, `AGENTS.md`, `SKILLS.md`, `GIT.md`, `PLAN.md`, `README.md`; extracción de imágenes y paleta desde los PDF de Figma. | ⬜ Pendiente de revisión |
 | `ia/estructura-base` | Maquetador | | | |
 | `ia/maquetacion-paginas` | Maquetador | | | |
 | `ia/menu-movil-y-tabs` | Interacción | | | |

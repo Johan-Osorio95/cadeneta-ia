@@ -31,6 +31,8 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
 - ✅ `.gitignore` (sistema, editores, temporales, `node_modules`, originales sin optimizar).
 - ✅ `.gitattributes` (`* text=auto eol=lf` y binarios marcados).
 - ✅ `AGENTS.md`, `SKILLS.md`, `GIT.md`, `PLAN.md`, `README.md`.
+- ✅ Capturas del Figma de la PEC 3 en `docs/figma/` e imágenes originales extraídas.
+- ✅ Paleta ajustada a los colores del Figma.
 - 🔄 Revisión y aprobación del plan por la alumna.
 - ⬜ Conectar con el repositorio de GitHub y hacer el primer `push`.
 
@@ -45,7 +47,8 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
   `<main>` vacío con su `<h1>` y footer.
 - ⬜ `css/style.css` con las 9 secciones comentadas, variables `:root` y reset.
 - ⬜ `js/main.js` con los 4 bloques comentados.
-- ⬜ Optimizar las fotos de producto a `.webp` + `.jpg` (máx. 800 px) con nombres en inglés.
+- ⬜ Optimizar las fotos de producto de `img/_originals/` a `.webp` + `.jpg` (máx. 800 px).
+- ⬜ Alojar la tipografía en `fonts/` (`.woff2`) con `@font-face`.
 - ⬜ Preparar el vídeo del hero (`.webm` + `.mp4`) y su póster.
 
 ## Fase 2 · Maquetación — `ia/maquetacion-paginas`
@@ -90,49 +93,80 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
 
 ---
 
+## Diseño de referencia (Figma PEC 3)
+
+Capturas exportadas en `docs/figma/` (`home.jpg`, `shop.jpg`, `orders.jpg`, `service.jpg`,
+`account.jpg`). Rasgos que la versión con IA debe respetar:
+
+- **Header en dos franjas:** franja rosa con logotipo circular a la izquierda, «Cadeneta»
+  centrado y botones-píldora Ubicación, Servicio y Usuario a la derecha; franja azul con
+  INICIO y Tienda a la izquierda y Carrito, Mi pedido y Buscar a la derecha.
+- **Botones-píldora** con sombra desplazada: añil con texto blanco en la franja azul, azul claro
+  en la franja rosa y **rosa para la página activa**.
+- **Fondo blanco** en el contenido y bandas azules a todo el ancho para agrupar tarjetas.
+- **Tarjetas de producto:** etiqueta rosa (nombre, «Valor: $», botones Carrito y Comprar)
+  sobre la foto. En Mi pedido, fotos con esquinas redondeadas y etiqueta rosa redondeada.
+- **Banner de imagen** bajo el header en Inicio, Tienda y Servicio.
+- **Flecha roja** para bajar al final del contenido y flecha hacia arriba en el footer
+  (volver arriba).
+- **Footer azul:** «Cadeneta» a la izquierda, «2026 - Todos los derechos reservados» en el
+  centro, enlaces y redes en dos columnas a la derecha.
+- **Tipografía** condensada y fina (en el PDF aparece como «FigmaGlyphs», no se puede saber su
+  nombre). Propuesta: *Pathway Gothic One* (licencia OFL) **alojada en el propio repositorio**
+  (`fonts/`), para no depender de un CDN.
+
+### Diferencias entre el Figma y el enunciado (a decidir)
+
+| Punto | Figma PEC 3 | Enunciado PEC 6 | Propuesta |
+|-------|-------------|-----------------|-----------|
+| Hero de Inicio | Imagen fija | `<video>` | Vídeo corto montado con las fotos del banner, con la imagen como `poster`. |
+| Buscar | Botón | `input type="search"` + botón | Píldora «Buscar» que despliega el campo de búsqueda. |
+| Etiqueta del enlace a service.html | «Servicio» (y «Contacto» en su propia página) | «Servicio» | «Servicio» en las 5 páginas. |
+| Tienda | 3 secciones fijas | Tabs Todos/Bolsos/Blusas/Accesorios | Tabs que filtran esas 3 secciones. |
+| Categoría de Minibolso gato y Bolso Halloween | En «Blusas» | — | Moverlos a «Bolsos». |
+
 ## Inventario de contenido
 
-### Asignación de imágenes a productos (propuesta, pendiente de confirmar)
+### Imágenes de producto (extraídas de los PDF de Figma) ✅
 
-| Producto | Página | Imagen de origen | Nombre final |
-|----------|--------|------------------|--------------|
-| Amigurumi: Marciano | Inicio, Mi pedido | `descarga (4).jpg` | `amigurumi-martian` |
-| Bolso rosa oscuro | Inicio | `Captura 185708` | `bag-dark-pink` |
-| Suéter fucsia y negro | Inicio | `Pink & Black Crochet Cardigan` | `sweater-fuchsia-black` |
-| Amigurumi Chimuelo | Inicio | `Crochet amigurumi.jpg` | `amigurumi-toothless` |
-| Bolso verde viche | Inicio | `Captura 185651` | `bag-green` |
-| Bolso rosa claro | Inicio | `Captura 185732` | `bag-light-pink` |
-| Bolso blanco | Tienda | `Captura 185924` | `bag-white` |
-| Bolso marrón suave | Tienda | ❓ Falta imagen | `bag-soft-brown` |
-| Bolso café | Tienda | ❓ Falta imagen | `bag-coffee` |
-| Blusa Grinch | Tienda | `descarga (5).jpg` | `blouse-grinch` |
-| Minibolso gato | Tienda | `descarga (2).jpg` | `mini-bag-cat` |
-| Bolso Halloween | Tienda | `Crochet Halloween Bag` | `bag-halloween` |
-| Amigurumi Spider-Man | Tienda | ❓ Falta imagen (¿Sonic?) | `amigurumi-spiderman` |
-| Guantes cortos | Tienda | `descarga (1).jpg` | `gloves-short` |
-| Amigurumi Cuervo | Tienda | `descarga.jpg` | `amigurumi-crow` |
-| Amigurumi Terror | Mi pedido | `Creepy or Kawaii Bunny` | `amigurumi-terror` |
-| Saco de Jack | Mi pedido | `Captura 193505` | `sweater-jack` |
-| Traje de espanto | Mi pedido | `cool knitted sweater.jpg` | `coat-spooky` |
-| Bufanda de gato | Mi pedido | ❓ Falta imagen (¿bandana de calavera?) | `scarf-cat` |
-| Gorros de pareja | Mi pedido | `descarga (3).jpg` | `hats-couple` |
+Originales en `img/_originals/` (ignorada por Git); en `ia/estructura-base` se exportan a
+`img/products/` en `.webp` + `.jpg`.
 
-Imágenes sin asignar: `Captura 190119` (blusa rosa calada), `Captura 193725` (bandana de
-calavera), `Black Skull Beanie`, `Cute Fluffy Sonic`, `descarga (23).jpg` (vidriera de El
-Principito, no parece un producto).
+| Producto | Página (Figma) | Archivo |
+|----------|----------------|---------|
+| Amigurumi: Marciano | Inicio, Mi pedido | `amigurumi-martian` |
+| Bolso rosa oscuro | Inicio | `bag-dark-pink` |
+| Suéter fucsia y negro | Inicio | `sweater-fuchsia-black` |
+| Amigurumi Chimuelo | Inicio | `amigurumi-toothless` |
+| Bolso verde viche | Inicio | `bag-green` |
+| Bolso rosa claro | Inicio | `bag-light-pink` |
+| Bolso blanco | Tienda · Bolsos | `bag-white` |
+| Bolso marrón suave | Tienda · Bolsos | `bag-soft-brown` |
+| Bolso café | Tienda · Bolsos | `bag-coffee` |
+| Blusa Grinch | Tienda · Blusas | `blouse-grinch` |
+| Minibolso gato | Tienda · Blusas (propuesta: Bolsos) | `mini-bag-cat` |
+| Bolso Halloween | Tienda · Blusas (propuesta: Bolsos) | `bag-halloween` |
+| Amigurumi Spider-Man | Tienda · Accesorios | `amigurumi-spiderman` |
+| Guantes cortos | Tienda · Accesorios | `gloves-short` |
+| Amigurumi Cuervo | Tienda · Accesorios | `amigurumi-crow` |
+| Amigurumi Terror | Mi pedido | `amigurumi-terror` |
+| Traje de espanto | Mi pedido | `coat-spooky` |
+| Saco de Jack | Mi pedido | `sweater-jack` |
+| Bufanda de gato | Mi pedido | `scarf-cat` |
+| Gorros de pareja | Mi pedido | `hats-couple` |
+| Banner Inicio / Tienda / Servicio | — | `hero-home`, `hero-shop`, `hero-service` |
 
-### Categorías de la tienda
-- **Bolsos:** todos los bolsos y el minibolso.
-- **Blusas:** Blusa Grinch, Suéter fucsia y negro (y blusa rosa si se añade).
-- **Accesorios:** Guantes cortos, amigurumis y gorros.
+### Precios
+En el Figma aparece «Valor: $» sin cifra. ⬜ Pendiente: precios reales (si no, la IA propone
+precios de ejemplo y se marcan como tales en el README).
 
 ---
 
 ## Decisiones
 
 - Solo frontend: sin backend, CMS, frameworks ni librerías externas.
-- Tipografías del sistema (sin Google Fonts) para no tener dependencias externas.
-- Paleta basada en los colores del logotipo, ajustada a contraste AA (ver `SKILLS.md`).
+- Tipografía alojada en el repositorio (sin Google Fonts ni CDN) para no tener dependencias externas.
+- Paleta tomada directamente del Figma de la PEC 3; todas las combinaciones de texto pasan AA (ver `SKILLS.md`).
 - Los `id` se usan en HTML para `label`/`for`, relaciones ARIA y anclas; nunca en CSS.
 - El `<iframe>` del mapa es la única carga externa (lo pide el enunciado).
 - La IA se usa como apoyo; todo el código lo revisa, corrige y aprueba la alumna.
@@ -143,3 +177,4 @@ Principito, no parece un producto).
 |-------|------|------------------|--------|
 | 2026-12-19 | `main` | Claude (Maquetador) | `chore:` inicializa el repositorio. |
 | 2026-12-19 | `ia/gobernanza` | Claude (Maquetador) | `ia:` crea estructura de carpetas, `.gitignore`, `.gitattributes` y archivos de gobernanza. Propone el plan por ramas. |
+| 2026-12-19 | `ia/gobernanza` | Claude (Maquetador) | `ia:` añade las capturas del Figma de la PEC 3, extrae las 20 fotos de producto y los 3 banners, y ajusta la paleta y el plan al diseño. |

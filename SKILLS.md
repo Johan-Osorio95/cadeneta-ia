@@ -93,8 +93,9 @@ se vuelve a revisar (ver `GIT.md`).
 - [ ] `loading="lazy"` en todas las imágenes que no se ven al cargar y en el `<iframe>` del mapa.
 - [ ] Vídeo del hero en `.webm` + `.mp4`, con `poster`, `autoplay`, `muted`, `loop` y
       `playsinline`, y peso contenido (< 3 MB).
-- [ ] Sin dependencias externas: ni CDN, ni librerías, ni fuentes remotas. (Única excepción
-      aceptada: el `<iframe>` del mapa de Ubicación que pide el enunciado.)
+- [ ] Sin dependencias externas: ni CDN, ni librerías, ni fuentes remotas (la tipografía va en
+      `fonts/` dentro del repositorio). Única excepción aceptada: el `<iframe>` del mapa de
+      Ubicación que pide el enunciado.
 - [ ] **Validador W3C de HTML** (<https://validator.w3.org/>) con **0 errores** en las 5 páginas.
 - [ ] **Validador W3C de CSS** (<https://jigsaw.w3.org/css-validator/>) con **0 errores**.
 - [ ] Consola del navegador **sin errores** en las 5 páginas.
@@ -110,19 +111,19 @@ se vuelve a revisar (ver `GIT.md`).
 
 ## Paleta de referencia y contraste (comprobado)
 
-Colores base tomados del logotipo de Cadeneta (`#F3BBCD`, `#BAD2EE`, `#9B8493`) y ajustados para
-cumplir AA. Pendiente de confirmar con las capturas de Figma de la PEC 3.
+Colores tomados directamente del diseño de Figma de la PEC 3 (`docs/figma/`).
 
-| Variable | Valor | Uso | Contraste |
-|----------|-------|-----|-----------|
-| `--color-bg` | `#FBF5EF` | Fondo crema | — |
-| `--color-text` | `#2E2A2B` | Texto principal (carbón suave) | 13,09:1 sobre `--color-bg` ✅ |
-| `--color-text-soft` | `#5E5457` | Texto secundario | 6,74:1 sobre `--color-bg` ✅ |
-| `--color-primary` | `#F3BBCD` | Rosa empolvado (fondos de botón, acentos) | Texto `#2E2A2B` encima: 8,64:1 ✅ |
-| `--color-accent` | `#BAD2EE` | Azul del logo (etiquetas, fondos) | Texto `#2E2A2B` encima: 9,14:1 ✅ |
-| `--color-brand` | `#6B5465` | Malva oscuro (enlaces, títulos) | 6,30:1 sobre `--color-bg` ✅ |
-| `--color-strong` | `#A8445F` | Rosa intenso (botón «Comprar», precios) | Blanco encima: 5,74:1 ✅ |
-| `#9B8493` (malva del logo) | — | Solo decorativo, **nunca** para texto | 3,17:1 ❌ |
+| Variable | Valor | Uso en el Figma | Contraste |
+|----------|-------|-----------------|-----------|
+| `--color-bg` | `#FFFFFF` | Fondo del contenido | — |
+| `--color-header` | `#FFD8D8` | Franja superior del header | Texto `--color-text` encima: 12,81:1 ✅ |
+| `--color-band` | `#8EC5FF` | Franja de navegación, bandas de tarjetas, formularios y footer | Texto `--color-text` encima: 9,23:1 ✅ |
+| `--color-pill` | `#372AAC` | Botones-píldora de navegación (añil) | Texto blanco encima: 10,05:1 ✅ · Sobre `--color-band`: 5,54:1 ✅ |
+| `--color-pink` | `#FAB1D9` | Etiquetas de producto y píldora de la página activa | Texto `--color-text` encima: 9,85:1 ✅ · Texto `--color-pill`: 5,91:1 ✅ |
+| `--color-text` | `#1F1B2E` | Texto principal (carbón suave) | 16,74:1 sobre blanco ✅ |
+| `--color-arrow` | `#FF0000` | Flechas de bajar / volver arriba (icono, no texto) | 4,00:1 sobre blanco ✅ (mínimo 3:1 para iconos) |
+| `--color-error` | `#D00000` | Mensajes de error de formulario (texto) | 5,70:1 sobre blanco ✅ |
+| Colores del logotipo | `#F3BBCD`, `#BAD2EE`, `#9B8493` | Solo dentro del SVG del logo | — |
 
 > Antes de fusionar una rama de IA, repasar esta lista. La IA debe corregir lo que no cumpla; la
 > alumna verifica el resultado.

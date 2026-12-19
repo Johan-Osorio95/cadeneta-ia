@@ -11,7 +11,7 @@ PEC 3 y comparada críticamente con el proyecto manual.
 |---|---|
 | **Web publicada** | _Pendiente: `https://<usuario>.github.io/<repositorio>/`_ |
 | **Repositorio** | _Pendiente: enlace al repositorio de GitHub_ |
-| **Diseño Figma (PEC 3)** | _Pendiente: enlace al archivo de Figma_ |
+| **Diseño Figma (PEC 3)** | Capturas en [`docs/figma/`](docs/figma/) · _Pendiente: enlace público al archivo de Figma_ |
 | **Autora** | Jeidy |
 | **Asignatura** | Diseño Web · Curso 2025/2026 |
 
@@ -53,6 +53,7 @@ cadeneta-ia/
 ├── js/main.js
 ├── img/  (logo/, products/, hero/)
 ├── video/
+├── fonts/           ← tipografía alojada en local (.woff2)
 ├── docs/ (figma/, screenshots/)
 ├── README.md   ← este documento
 ├── PLAN.md     ← tablero de tareas e historial
@@ -62,6 +63,15 @@ cadeneta-ia/
 ├── .gitignore
 └── .gitattributes
 ```
+
+## Diseño de referencia
+
+| Inicio | Tienda | Mi pedido | Servicio | Usuario |
+|---|---|---|---|---|
+| ![Figma Inicio](docs/figma/home.jpg) | ![Figma Tienda](docs/figma/shop.jpg) | ![Figma Mi pedido](docs/figma/orders.jpg) | ![Figma Servicio](docs/figma/service.jpg) | ![Figma Usuario](docs/figma/account.jpg) |
+
+Paleta: rosa `#FFD8D8`, azul `#8EC5FF`, añil `#372AAC`, rosa etiqueta `#FAB1D9`, texto
+`#1F1B2E` y fondo blanco (contrastes comprobados en [`SKILLS.md`](SKILLS.md)).
 
 ## Tecnologías y reglas
 
