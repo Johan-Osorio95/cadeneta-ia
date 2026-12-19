@@ -14,7 +14,7 @@ Web **estática y multipágina**, con 5 páginas enlazadas entre sí por rutas r
 
 | Archivo | Página | Contenido principal |
 |---------|--------|---------------------|
-| `index.html` | Inicio | Hero con vídeo y `<h1>`, carrusel de NOVEDADES. |
+| `index.html` | Inicio | Hero con vídeo y `<h1>`, NOVEDADES en dos filas de tres (como el Figma). |
 | `shop.html` | Tienda | Tabs de categorías (Todos, Bolsos, Blusas, Accesorios) y catálogo en Grid. |
 | `orders.html` | Mi pedido | Tus pedidos, botón «Seguir pedido» con modal de estado. |
 | `service.html` | Servicio | Contacto, formulario «¿Tienes dudas?», datos de contacto y mapa de Ubicación. |
@@ -106,4 +106,5 @@ La **alumna** revisa, adapta y decide el resultado final de cada rama antes del 
 | `ia/menu-movil-y-tabs` | Interacción | Claude (Claude Code) | Menú hamburguesa, buscador desplegable, carrusel, tabs accesibles, búsqueda y pausa de vídeo. | ⬜ Pendiente |
 | `ia/carrito-y-formularios` | Interacción | Claude (Claude Code) | Carrito con localStorage, modal de seguimiento, validación de formularios y vistas de cuenta. | ⬜ Pendiente |
 | `ia/diseno-elegante` | Maquetador | Claude (Claude Code) | Vídeo nuevo sin zoom, tarjetas con imagen 4:5 centrada, sombras suaves, franja de ventajas, subtítulos, etiqueta «Nuevo», corrección del desbordamiento en móvil. | ⬜ Pendiente |
+| `ia/novedades-cuadricula` | Maquetador | Claude (Claude Code) | NOVEDADES vuelve a la cuadrícula de dos filas del Figma; se elimina el carrusel; `scroll-snap` pasa a las pestañas de la tienda en móvil. | ⬜ Pendiente |
 | `ia/accesibilidad-w3c` | Revisor de accesibilidad | Claude (Claude Code) + W3C + axe-core | Validación completa, nombres accesibles (WCAG 2.5.3), foco visible y header que no tapa el foco. | ⬜ Pendiente |

@@ -35,7 +35,7 @@ flowchart LR
 
 | Página | Archivo | Contenido | Interacción JS |
 |--------|---------|-----------|----------------|
-| Inicio | `index.html` | Hero con vídeo artesanal y NOVEDADES. | Carrusel, carrito, pausa de vídeo. |
+| Inicio | `index.html` | Hero con vídeo artesanal y NOVEDADES en dos filas de tres. | Carrito, pausa de vídeo. |
 | Tienda | `shop.html` | Catálogo completo en CSS Grid. | Tabs de categorías, carrito. |
 | Mi pedido | `orders.html` | Tus pedidos. | Modal «Seguir pedido». |
 | Servicio | `service.html` | Contacto, formulario y mapa de Ubicación. | Validación y confirmación del formulario. |
@@ -123,12 +123,13 @@ Paleta: rosa `#FFD8D8`, azul `#8EC5FF`, añil `#372AAC`, rosa etiqueta `#FAB1D9`
 |-------|-----------------|---------------------------------------------------|-----------------------------|------|
 | Estructura y gobernanza | Carpetas, `.gitignore`, `.gitattributes`, AGENTS, SKILLS, GIT, PLAN, README. Extracción de las 20 fotos y 3 banners de los PDF de Figma; paleta del Figma con contrastes calculados. | La primera paleta salió del logotipo, no del Figma (no había capturas); se rehízo al recibir los PDF. | _Completar_ | `ia/gobernanza` |
 | HTML de las 5 páginas | `<head>` con SEO y Open Graph, header y footer comunes, contenido de cada página, textos de ejemplo y precios de ejemplo. | — | _Completar_ | `ia/estructura-base`, `ia/maquetacion-paginas` |
-| CSS | `style.css` en 9 secciones, BEM, variables del Figma, Grid y Flexbox, carrusel con `scroll-snap`, responsive *mobile first*. | — | _Completar_ | `ia/estructura-base`, `ia/maquetacion-paginas` |
+| CSS | `style.css` en 9 secciones, BEM, variables del Figma, Grid y Flexbox, pestañas con `scroll-snap` en móvil, responsive *mobile first*. | — | _Completar_ | `ia/estructura-base`, `ia/maquetacion-paginas` |
 | Vídeo del hero | Vídeo de 15 s montado con las fotos del proyecto (`.webm` + `.mp4`) y póster. | — | _Completar_ | `ia/estructura-base` |
 | Menú, buscador, carrusel y tabs | `menuToggleHandler`, `searchToggleHandler`, carrusel, tabs con flechas de teclado, búsqueda `?q=`, pausa del vídeo. | — | _Completar_ | `ia/menu-movil-y-tabs` |
 | Carrito, modal y formularios | Carrito lateral con `localStorage`, modal «Seguir pedido», validación con mensajes en el DOM, vistas de cuenta. | 1) `role="dialog"` en un `<aside>` (error W3C): se cambió a `<div>`. 2) Al abrir el carrito el foco no entraba porque `visibility` tenía transición: se quitó el retardo al abrir. | _Completar_ | `ia/carrito-y-formularios` |
 | Accesibilidad y W3C | Auditoría W3C + axe-core, nombres accesibles alineados con el texto visible, foco visible sobre fondos oscuros, header fijo que no tapa el foco. | 7 botones cuyo `aria-label` no contenía el texto visible (WCAG 2.5.3), p. ej. «Siguiente» → «Iniciar sesión». | _Completar_ | `ia/accesibilidad-w3c` |
 | Pulido visual (petición propia tras revisar la primera versión) | Vídeo con fundidos sin zoom, tarjetas 4:5 centradas con sombras suaves, franja de ventajas, subtítulos, etiqueta «Nuevo». | El primer vídeo «temblaba» por el zoom de ffmpeg; las fotos horizontales recortaban los productos; el carrusel ensanchaba la página en móvil. | _Completar_ | `ia/diseno-elegante` |
+| NOVEDADES como en el Figma (petición propia) | Cuadrícula de dos filas de tres en lugar del carrusel deslizable que había propuesto la IA. | La IA había cambiado el diseño del Figma (dos filas) por un carrusel sin que se lo pidiera. | _Completar_ | `ia/novedades-cuadricula` |
 | Textos de la web | Textos de ejemplo de todas las páginas. | — | _Completar_ | — |
 
 > El historial de Git lo demuestra: los commits `ia:` son de la IA y los `fix:` serán tus
