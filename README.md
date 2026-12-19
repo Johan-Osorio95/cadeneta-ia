@@ -97,6 +97,7 @@ Paleta: rosa `#FFD8D8`, azul `#8EC5FF`, añil `#372AAC`, rosa etiqueta `#FAB1D9`
 |-------------|----------------------|
 | **Claude** (Claude Code, modelo Claude Opus 5.5) | Estructura del repositorio y archivos de gobernanza, extracción de imágenes y paleta de los PDF de Figma, HTML, CSS y JavaScript de cada rama, montaje del vídeo del hero y revisión de accesibilidad. |
 | **Validador W3C Nu Html Checker** (`vnu.jar`, el mismo motor que validator.w3.org) | Validar las 5 páginas y `style.css` antes de cada *merge*. |
+| **EDSR** (superresolución con OpenCV) | Ampliar las fotos de producto más pequeñas y los banners con mejor nitidez que un reescalado normal. |
 | **axe-core** (Deque) en Chrome sin interfaz | Auditoría automática de accesibilidad WCAG 2.1 AA en móvil y escritorio. |
 | _Completar si usaste otras_ | _Por ejemplo: generación de textos, revisión de errores…_ |
 
@@ -133,6 +134,7 @@ Paleta: rosa `#FFD8D8`, azul `#8EC5FF`, añil `#372AAC`, rosa etiqueta `#FAB1D9`
 | Botones de la portada (petición propia) | La IA había añadido un segundo botón «Novedades» que solo bajaba dentro de la misma página. | — | Se deja un único botón, «Ver la tienda». | `ia/portada-un-boton` |
 | Botón Ubicación del header (decisión propia) | — | — | Se quita porque llevaba a la misma página que Servicio; el mapa se mantiene en Servicio. | `ia/header-sin-ubicacion` |
 | Flecha de bajar e imágenes (petición propia) | Reexportación de las fotos a 900 px de ancho (banners a 1800 px) con calidad 88 y enfoque suave. | — | Se quita la flecha roja de bajar; se mantiene la de volver arriba. | `ia/imagenes-hd` |
+| Logo y banner (petición propia) | La IA había dibujado un logo simplificado en lugar del original. | — | Se usa el logo SVG original («Tejidos a mano») y una foto de ovillos en alta resolución aportada por mí; las fotos más pequeñas se mejoran con superresolución EDSR. | `ia/logo-y-banner-hd` |
 | Textos de la web | Textos de ejemplo de todas las páginas. | — | _Completar_ | — |
 
 > El historial de Git lo demuestra: los commits `ia:` son de la IA y los `fix:` serán tus
