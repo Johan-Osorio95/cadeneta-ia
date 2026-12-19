@@ -17,7 +17,7 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
 |------|------|--------|
 | 0. Gobernanza y estructura del repositorio | `ia/gobernanza` | ✅ |
 | 1. Estructura base de las 5 páginas | `ia/estructura-base` | ✅ |
-| 2. Maquetación y responsive | `ia/maquetacion-paginas` | ⬜ |
+| 2. Maquetación y responsive | `ia/maquetacion-paginas` | ✅ |
 | 3. Menú móvil, carrusel y tabs | `ia/menu-movil-y-tabs` | ⬜ |
 | 4. Carrito, modales y formularios | `ia/carrito-y-formularios` | ⬜ |
 | 5. Accesibilidad y validación W3C | `ia/accesibilidad-w3c` | ⬜ |
@@ -52,14 +52,14 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
 - ✅ Añadir el vídeo del hero (`.webm` + `.mp4`, ya montado en `video/_originals/`) y su póster.
 
 ## Fase 2 · Maquetación — `ia/maquetacion-paginas`
-- ⬜ `index.html`: hero con vídeo y `<h1>`; sección NOVEDADES con 6 tarjetas (`<article>`,
+- ✅ `index.html`: hero con vídeo y `<h1>`; sección NOVEDADES con 6 tarjetas (`<article>`,
   `<picture>`, precio, botones Carrito y Comprar).
-- ⬜ `shop.html`: tabs (Todos, Bolsos, Blusas, Accesorios) y catálogo en CSS Grid.
-- ⬜ `orders.html`: «Tus pedidos» con 6 pedidos y botón «Seguir pedido».
-- ⬜ `service.html`: «Comunícate con nosotros», acceso rápido, formulario «¿Tienes dudas?», datos
+- ✅ `shop.html`: tabs (Todos, Bolsos, Blusas, Accesorios) y catálogo en CSS Grid.
+- ✅ `orders.html`: «Tus pedidos» con 6 pedidos y botón «Seguir pedido».
+- ✅ `service.html`: «Comunícate con nosotros», acceso rápido, formulario «¿Tienes dudas?», datos
   de contacto y mapa de Ubicación.
-- ⬜ `account.html`: formulario «INICIA SESIÓN» y vistas de registro y recuperación.
-- ⬜ Responsive *mobile first*: móvil, tablet y escritorio.
+- ✅ `account.html`: formulario «INICIA SESIÓN» y vistas de registro y recuperación.
+- ✅ Responsive *mobile first*: móvil, tablet y escritorio.
 
 ## Fase 3 · Interacción I — `ia/menu-movil-y-tabs`
 - ⬜ Menú hamburguesa (`menuToggleHandler`, `aria-expanded`, cierre con Escape).
@@ -180,3 +180,4 @@ En el Figma aparece «Valor: $» sin cifra. ✅ Decisión: precios de ejemplo pr
 | 2026-12-19 | `ia/gobernanza` | Jeidy | Aprueba el plan y decide: Pompiere, vídeo con fotos, «Servicio», bolsos en «Bolsos», precios de ejemplo. |
 | 2026-12-19 | `main` | Claude | `merge:` integra `ia/gobernanza` tras la aprobación. |
 | 2026-12-19 | `ia/estructura-base` | Claude (Maquetador) | 5 páginas con head SEO/OG, header y footer globales, CSS base, JS con 4 bloques, imágenes webp+jpg, vídeo y logo. W3C HTML y CSS: 0 errores. |
+| 2026-12-19 | `ia/maquetacion-paginas` | Claude (Maquetador) | Contenido de las 5 páginas, catálogo en Grid, carrusel con scroll-snap, formularios y responsive móvil/tablet/escritorio. W3C: 0 errores. |
