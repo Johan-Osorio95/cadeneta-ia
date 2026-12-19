@@ -22,6 +22,7 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
 | 4. Carrito, modales y formularios | `ia/carrito-y-formularios` | ✅ |
 | 5. Accesibilidad y validación W3C | `ia/accesibilidad-w3c` | ✅ |
 | 5b. Pulido visual (petición de la alumna) | `ia/diseno-elegante` | ✅ |
+| 5c. NOVEDADES como en el Figma (petición de la alumna) | `ia/novedades-cuadricula` | ✅ |
 | 6. Revisión manual, comparación y publicación | `manual/revision-y-comparacion` → `main` | ⬜ |
 
 ---
@@ -92,6 +93,13 @@ que la página se vea elegante, sofisticada, que den ganas de comprar, sin perde
 - ✅ Tarjetas con esquinas redondeadas y sombras suaves; «Comprar» destacado en añil.
 - ✅ Franja de ventajas, subtítulos y remate de «cadeneta» bajo los títulos; etiqueta «Nuevo».
 - ✅ Corregido el desbordamiento horizontal en móvil (el carrusel ensanchaba la página).
+- ✅ W3C 0 errores, axe 0 incumplimientos, consola limpia.
+
+## Fase 5c · NOVEDADES como en el Figma — `ia/novedades-cuadricula`
+Petición de la alumna: «No le cambies el diseño, novedades eran dos filas, ahora es un deslizable».
+- ✅ NOVEDADES vuelve a dos filas de tres tarjetas (una columna en móvil, dos en tablet).
+- ✅ Eliminados el carrusel, sus botones y su JavaScript.
+- ✅ `scroll-snap` se mantiene en las pestañas de la tienda en móvil.
 - ✅ W3C 0 errores, axe 0 incumplimientos, consola limpia.
 
 ## Fase 6 · Revisión manual y publicación — `manual/revision-y-comparacion`
@@ -196,3 +204,4 @@ En el Figma aparece «Valor: $» sin cifra. ✅ Decisión: precios de ejemplo pr
 | 2026-12-19 | `ia/carrito-y-formularios` | Claude (Interacción) | Carrito lateral con contador, total y localStorage, modal de seguimiento, validación de formularios con mensajes en el DOM y vistas de cuenta. La revisión detectó 2 fallos de la IA (role=dialog en <aside> y foco que no entraba en el carrito), corregidos en la misma rama. |
 | 2026-12-19 | `ia/accesibilidad-w3c` | Claude (Revisor de accesibilidad) | W3C HTML/CSS 0 errores, axe-core 0 incumplimientos, 97,6 % de medidas relativas, nombres accesibles WCAG 2.5.3 y foco visible. |
 | 2026-12-19 | `ia/diseno-elegante` | Jeidy + Claude (Maquetador) | Jeidy pide un diseño más elegante, vídeo sin temblor e imágenes centradas. La IA rehace el vídeo y pule tarjetas, carrusel y portada; detecta y corrige un desbordamiento horizontal en móvil. |
+| 2026-12-19 | `ia/novedades-cuadricula` | Jeidy + Claude (Maquetador) | Jeidy detecta que la IA cambió NOVEDADES (dos filas en el Figma) por un carrusel. Se vuelve a la cuadrícula del Figma. |

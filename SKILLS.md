@@ -63,7 +63,7 @@ se vuelve a revisar (ver `GIT.md`).
 - [ ] **Más del 80 %** de las medidas en unidades relativas (`rem`, `em`, `%`, `vh`, `vw`,
       `fr`, `ch`). Los `px` solo para bordes finos y sombras.
 - [ ] Layout con **Flexbox** y **CSS Grid**.
-- [ ] Carrusel de novedades con `scroll-snap-type` (y `scroll-snap-align` en sus elementos).
+- [ ] `scroll-snap-type` en algún componente (pestañas de la tienda en móvil, con `scroll-snap-align` en cada pestaña).
 - [ ] Media Queries para **escritorio**, **tablet** y **móvil** (enfoque *mobile first*).
 - [ ] Prohibido: `!important`, selectores de ID, `transition: all`, `z-index` > 100.
 - [ ] Propiedades abreviadas (`margin`, `padding`, `inset`, `border`, `font`, `background`…) en
@@ -134,6 +134,7 @@ Colores tomados directamente del diseño de Figma de la PEC 3 (`docs/figma/`).
 | `ia/menu-movil-y-tabs` | ✅ 0 | ✅ 0 | — | ✅ | — |
 | `ia/carrito-y-formularios` | ❌ 10 → ✅ 0 | ✅ 0 | — | ✅ | `role="dialog"` en `<aside>`; foco que no entraba en el carrito. |
 | `ia/diseno-elegante` | ✅ 0 | ✅ 0 | ✅ 0 | ✅ | Desbordamiento horizontal en móvil (carrusel dentro de Grid sin `min-width: 0`). |
+| `ia/novedades-cuadricula` | ✅ 0 | ✅ 0 | ✅ 0 | ✅ | — |
 | `ia/accesibilidad-w3c` | ✅ 0 | ✅ 0 | ✅ 0 | ✅ | 7 `aria-label` sin el texto visible (WCAG 2.5.3); foco poco visible sobre el vídeo y las píldoras añil; header fijo que tapaba el campo enfocado. |
 
 > Antes de fusionar una rama de IA, repasar esta lista. La IA debe corregir lo que no cumpla; la
