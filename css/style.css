@@ -926,6 +926,161 @@ h4 {
   font-size: var(--fs-s);
 }
 
+/* --- 6.12 Panel del carrito --- */
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-overlay);
+  border: 0;
+  background: var(--color-backdrop);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--duration) var(--ease), visibility var(--duration) var(--ease);
+}
+
+.cart {
+  position: fixed;
+  inset: 0 0 0 auto;
+  z-index: var(--z-dialog);
+  display: grid;
+  grid-template-rows: auto auto 1fr auto auto auto;
+  gap: var(--space-m);
+  width: min(100%, 26rem);
+  padding: var(--space-l);
+  background: var(--color-white);
+  box-shadow: -0.3rem 0 0 var(--color-band);
+  overflow-y: auto;
+  transform: translateX(100%);
+  visibility: hidden;
+  transition: transform var(--duration) var(--ease), visibility var(--duration) var(--ease);
+}
+
+.cart__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart__title {
+  font-size: var(--fs-xl);
+}
+
+.cart__close,
+.modal__close {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0.0625rem solid var(--color-text);
+  border-radius: 50%;
+  background: var(--color-pink);
+  font-size: var(--fs-m);
+}
+
+.cart__list {
+  display: grid;
+  align-content: start;
+  gap: var(--space-s);
+}
+
+.cart__item {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: var(--space-s);
+  padding: var(--space-s) var(--space-m);
+  background: var(--color-header);
+}
+
+.cart__item-name {
+  font-family: var(--font-display);
+  font-size: var(--fs-m);
+  line-height: 1.1;
+}
+
+.cart__item-price {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+}
+
+.cart__remove {
+  width: 2rem;
+  height: 2rem;
+  border: 0.0625rem solid var(--color-text);
+  border-radius: 50%;
+  background: var(--color-white);
+}
+
+.cart__total {
+  font-family: var(--font-display);
+  font-size: var(--fs-l);
+  text-align: right;
+}
+
+.cart__message {
+  min-height: 1.6em;
+  color: var(--color-success);
+  font-weight: 600;
+}
+
+/* --- 6.13 Modal de seguimiento --- */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-dialog);
+  display: grid;
+  place-items: center;
+  padding: var(--space-m);
+  background: var(--color-backdrop);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--duration) var(--ease), visibility var(--duration) var(--ease);
+}
+
+.modal__box {
+  position: relative;
+  display: grid;
+  gap: var(--space-m);
+  width: min(100%, 30rem);
+  padding: var(--space-xl) var(--space-l) var(--space-l);
+  border-radius: var(--radius-l);
+  background: var(--color-white);
+  box-shadow: var(--shadow-box);
+}
+
+.modal__close {
+  position: absolute;
+  inset: var(--space-m) var(--space-m) auto auto;
+}
+
+.modal__title {
+  font-size: var(--fs-xl);
+}
+
+.modal__product {
+  font-family: var(--font-display);
+  font-size: var(--fs-l);
+}
+
+.tracking {
+  display: grid;
+  gap: var(--space-s);
+}
+
+.tracking__step {
+  display: flex;
+  align-items: center;
+  gap: var(--space-s);
+  padding: var(--space-s) var(--space-m);
+  border-radius: var(--radius-pill);
+  background: var(--color-header);
+}
+
+.tracking__step::before {
+  content: "○";
+  font-weight: 700;
+}
+
 /* ==========================================================================
    7. PÁGINAS
    ========================================================================== */
@@ -1040,6 +1195,65 @@ h4 {
 
 .auth__view--active {
   display: block;
+}
+
+/* Carrito y modal abiertos */
+.is-open {
+  visibility: visible;
+}
+
+.cart.is-open {
+  transform: translateX(0);
+}
+
+.overlay.is-open,
+.modal.is-open {
+  opacity: 1;
+}
+
+.page--locked {
+  overflow: hidden;
+}
+
+/* Pasos del seguimiento */
+.tracking__step--done {
+  background: var(--color-band);
+}
+
+.tracking__step--done::before {
+  content: "✓";
+}
+
+.tracking__step--current {
+  background: var(--color-pink);
+  font-weight: 700;
+}
+
+.tracking__step--current::before {
+  content: "●";
+}
+
+/* Formularios */
+.form__input--invalid {
+  border: 0.125rem solid var(--color-error);
+}
+
+.form__status--success {
+  color: var(--color-success);
+}
+
+.form__status--error {
+  color: var(--color-error);
+}
+
+.cart-toggle--bump .cart-toggle__count {
+  animation: bump 0.4s var(--ease);
+}
+
+@keyframes bump {
+  50% {
+    transform: scale(1.35);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

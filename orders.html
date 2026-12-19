@@ -171,5 +171,34 @@
       <li><a class="footer__link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" title="Facebook de Cadeneta (se abre en una pestaña nueva)">Facebook</a></li>
     </ul>
   </footer>
+
+  <button class="overlay" type="button" tabindex="-1" title="Cerrar" aria-label="Cerrar panel"></button>
+
+  <aside class="cart" id="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
+    <div class="cart__header">
+      <h2 class="cart__title" id="cart-title">Tu carrito</h2>
+      <button class="cart__close" type="button" title="Cerrar carrito" aria-label="Cerrar carrito">✕</button>
+    </div>
+    <p class="cart__empty">Tu carrito está vacío. ¡Descubre nuestras novedades!</p>
+    <ul class="cart__list"></ul>
+    <p class="cart__total">Total: <span class="cart__total-value">$0</span></p>
+    <button class="button cart__checkout" type="button" title="Finalizar la compra" aria-label="Finalizar la compra">Finalizar compra</button>
+    <p class="cart__message" role="status" aria-live="polite"></p>
+  </aside>
+
+  <div class="modal" id="tracking-modal" role="dialog" aria-modal="true" aria-labelledby="tracking-title" aria-hidden="true">
+    <div class="modal__box">
+      <button class="modal__close" type="button" title="Cerrar seguimiento" aria-label="Cerrar seguimiento">✕</button>
+      <h2 class="modal__title" id="tracking-title">Estado del pedido</h2>
+      <p class="modal__product"></p>
+      <ol class="tracking">
+        <li class="tracking__step">Pedido recibido</li>
+        <li class="tracking__step">En preparación</li>
+        <li class="tracking__step">Enviado</li>
+        <li class="tracking__step">Entregado</li>
+      </ol>
+      <p class="modal__date"></p>
+    </div>
+  </div>
 </body>
 </html>
