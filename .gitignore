@@ -1,0 +1,43 @@
+# ─────────────────────────────────────────────
+# .gitignore — Cadeneta (PEC 6 · Proyecto con IA)
+# ─────────────────────────────────────────────
+
+# Sistema operativo
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editores e IDE
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.sublime-workspace
+*.code-workspace
+
+# Archivos temporales y copias de seguridad
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.log
+~$*
+
+# Dependencias (por si en algún momento se usara una herramienta local)
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Material de trabajo que NO se publica (originales sin optimizar)
+img/_originals/
+video/_originals/
+
+# Variables de entorno o credenciales (nunca deben subirse)
+.env
+.env.*
