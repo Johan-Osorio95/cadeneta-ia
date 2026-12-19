@@ -20,7 +20,7 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
 | 2. Maquetación y responsive | `ia/maquetacion-paginas` | ✅ |
 | 3. Menú móvil, carrusel y tabs | `ia/menu-movil-y-tabs` | ✅ |
 | 4. Carrito, modales y formularios | `ia/carrito-y-formularios` | ✅ |
-| 5. Accesibilidad y validación W3C | `ia/accesibilidad-w3c` | ⬜ |
+| 5. Accesibilidad y validación W3C | `ia/accesibilidad-w3c` | ✅ |
 | 6. Revisión manual, comparación y publicación | `manual/revision-y-comparacion` → `main` | ⬜ |
 
 ---
@@ -76,12 +76,12 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
 - ✅ Buscador del header: filtrado o mensaje en el DOM (sin `alert()`).
 
 ## Fase 5 · Calidad — `ia/accesibilidad-w3c`
-- ⬜ Pasar toda la checklist de `SKILLS.md`.
-- ⬜ Validador W3C HTML: 0 errores en las 5 páginas.
-- ⬜ Validador W3C CSS: 0 errores.
-- ⬜ Consola sin errores en las 5 páginas.
-- ⬜ Navegación completa con teclado y lector de pantalla.
-- ⬜ Comprobar que más del 80 % de las medidas son relativas.
+- ✅ Pasar toda la checklist de `SKILLS.md`.
+- ✅ Validador W3C HTML: 0 errores en las 5 páginas.
+- ✅ Validador W3C CSS: 0 errores.
+- ✅ Consola sin errores en las 5 páginas.
+- ✅ Navegación completa con teclado y lector de pantalla.
+- ✅ Comprobar que más del 80 % de las medidas son relativas.
 
 ## Fase 6 · Revisión manual y publicación — `manual/revision-y-comparacion`
 - ⬜ Correcciones manuales de la alumna (registrarlas con `fix:`).
@@ -183,3 +183,4 @@ En el Figma aparece «Valor: $» sin cifra. ✅ Decisión: precios de ejemplo pr
 | 2026-12-19 | `ia/maquetacion-paginas` | Claude (Maquetador) | Contenido de las 5 páginas, catálogo en Grid, carrusel con scroll-snap, formularios y responsive móvil/tablet/escritorio. W3C: 0 errores. |
 | 2026-12-19 | `ia/menu-movil-y-tabs` | Claude (Interacción) | Menú hamburguesa con aria-expanded, buscador desplegable, carrusel, tabs con flechas de teclado, búsqueda ?q= y pausa de vídeo. Probado en Chrome sin errores de consola. |
 | 2026-12-19 | `ia/carrito-y-formularios` | Claude (Interacción) | Carrito lateral con contador, total y localStorage, modal de seguimiento, validación de formularios con mensajes en el DOM y vistas de cuenta. La revisión detectó 2 fallos de la IA (role=dialog en <aside> y foco que no entraba en el carrito), corregidos en la misma rama. |
+| 2026-12-19 | `ia/accesibilidad-w3c` | Claude (Revisor de accesibilidad) | W3C HTML/CSS 0 errores, axe-core 0 incumplimientos, 97,6 % de medidas relativas, nombres accesibles WCAG 2.5.3 y foco visible. |
