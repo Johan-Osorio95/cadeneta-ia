@@ -15,6 +15,7 @@ antes de integrarlo en la versión publicada.
 | `ia/menu-movil-y-tabs` | Menú hamburguesa accesible, carrusel de novedades y tabs de la tienda. | IA (Interacción) |
 | `ia/carrito-y-formularios` | Panel del carrito, modal de seguimiento de pedido, formulario de contacto y vistas de la cuenta. | IA (Interacción) |
 | `ia/accesibilidad-w3c` | Pasada completa de `SKILLS.md`: contraste, foco, ARIA, validación W3C y consola limpia. | IA (Revisor de accesibilidad) |
+| `ia/diseno-elegante` | Pulido visual pedido por la alumna tras ver la primera versión: vídeo sin temblor, imágenes centradas y estética más elegante sin perder el Figma. | IA (Maquetador) |
 | `manual/revision-y-comparacion` | Correcciones hechas a mano por la alumna, README final y comparación con el proyecto manual. | Alumna |
 
 - **Una rama por bloque de trabajo** (ver `PLAN.md`). El nombre describe qué se hace en ella.

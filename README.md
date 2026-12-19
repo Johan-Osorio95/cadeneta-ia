@@ -128,6 +128,7 @@ Paleta: rosa `#FFD8D8`, azul `#8EC5FF`, añil `#372AAC`, rosa etiqueta `#FAB1D9`
 | Menú, buscador, carrusel y tabs | `menuToggleHandler`, `searchToggleHandler`, carrusel, tabs con flechas de teclado, búsqueda `?q=`, pausa del vídeo. | — | _Completar_ | `ia/menu-movil-y-tabs` |
 | Carrito, modal y formularios | Carrito lateral con `localStorage`, modal «Seguir pedido», validación con mensajes en el DOM, vistas de cuenta. | 1) `role="dialog"` en un `<aside>` (error W3C): se cambió a `<div>`. 2) Al abrir el carrito el foco no entraba porque `visibility` tenía transición: se quitó el retardo al abrir. | _Completar_ | `ia/carrito-y-formularios` |
 | Accesibilidad y W3C | Auditoría W3C + axe-core, nombres accesibles alineados con el texto visible, foco visible sobre fondos oscuros, header fijo que no tapa el foco. | 7 botones cuyo `aria-label` no contenía el texto visible (WCAG 2.5.3), p. ej. «Siguiente» → «Iniciar sesión». | _Completar_ | `ia/accesibilidad-w3c` |
+| Pulido visual (petición propia tras revisar la primera versión) | Vídeo con fundidos sin zoom, tarjetas 4:5 centradas con sombras suaves, franja de ventajas, subtítulos, etiqueta «Nuevo». | El primer vídeo «temblaba» por el zoom de ffmpeg; las fotos horizontales recortaban los productos; el carrusel ensanchaba la página en móvil. | _Completar_ | `ia/diseno-elegante` |
 | Textos de la web | Textos de ejemplo de todas las páginas. | — | _Completar_ | — |
 
 > El historial de Git lo demuestra: los commits `ia:` son de la IA y los `fix:` serán tus
@@ -151,7 +152,7 @@ Paleta: rosa `#FFD8D8`, azul `#8EC5FF`, añil `#372AAC`, rosa etiqueta `#FAB1D9`
 | W3C CSS | 0 errores |
 | axe-core WCAG 2.1 AA (móvil 390 px y escritorio 1366 px) | 0 incumplimientos |
 | Consola de Chrome en las 5 páginas | Sin errores |
-| Medidas relativas en `style.css` | 97,6 % (`rem`, `em`, `%`, `vh`, `vw`, `fr`, `ch`) |
+| Medidas relativas en `style.css` | 98,1 % (`rem`, `em`, `%`, `vh`, `vw`, `fr`, `ch`) |
 | Prohibiciones (`!important`, IDs en CSS, `transition: all`, `z-index` > 100, `style=`, `onclick=`, `var`, `innerHTML`, `.style`, `alert()`) | Ninguna |
 
 Capturas de la versión con IA en [`docs/screenshots/`](docs/screenshots/) (escritorio y móvil).
