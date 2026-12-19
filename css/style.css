@@ -1,0 +1,641 @@
+/* ==========================================================================
+   Cadeneta · Tienda artesanal de tejidos
+   PEC 6 · Proyecto con IA — Hoja de estilos única
+   Metodología BEM · Mobile first · Sin !important · Sin selectores de ID
+
+   ÍNDICE
+   1. Variables (:root)
+   2. Reset y base
+   3. Utilidades
+   4. Layout
+   5. Componentes globales (header, nav, botones, footer)
+   6. Componentes (hero, banner, tarjetas, carrusel, tabs, pedidos, formularios, carrito, modal)
+   7. Páginas
+   8. Estados (is-*, --active, --open)
+   9. Media queries (tablet y escritorio)
+   ========================================================================== */
+
+/* ==========================================================================
+   1. VARIABLES
+   ========================================================================== */
+
+@font-face {
+  font-family: "Pompiere";
+  src: url("../fonts/pompiere-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Colores del Figma PEC 3 (contrastes comprobados en SKILLS.md) */
+  --color-bg: #FFFFFF;
+  --color-header: #FFD8D8;
+  --color-band: #8EC5FF;
+  --color-pill: #372AAC;
+  --color-pink: #FAB1D9;
+  --color-text: #1F1B2E;
+  --color-white: #FFFFFF;
+  --color-arrow: #FF0000;
+  --color-error: #D00000;
+  --color-success: #1C6B3A;
+  --color-shadow: rgba(31, 27, 46, 0.45);
+  --color-backdrop: rgba(31, 27, 46, 0.55);
+
+  /* Tipografía */
+  --font-display: "Pompiere", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --fs-xs: 0.875rem;
+  --fs-s: 1rem;
+  --fs-m: 1.25rem;
+  --fs-l: 1.75rem;
+  --fs-xl: 2.5rem;
+  --fs-xxl: clamp(2.5rem, 6vw, 4.5rem);
+  --lh-tight: 1.15;
+  --lh-body: 1.6;
+
+  /* Espaciados */
+  --space-xs: 0.25rem;
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-xxl: 4rem;
+
+  /* Medidas */
+  --container: 75rem;
+  --radius-pill: 999rem;
+  --radius-m: 1rem;
+  --radius-l: 1.75rem;
+  --shadow-pill: 0.2rem 0.25rem 0 var(--color-shadow);
+  --shadow-box: 0.3rem 0.3rem 0 var(--color-shadow);
+  --focus-ring: 0.2rem solid var(--color-pill);
+
+  /* Movimiento */
+  --duration: 0.25s;
+  --ease: ease-in-out;
+
+  /* Capas (z-index máximo 100) */
+  --z-header: 50;
+  --z-overlay: 80;
+  --z-dialog: 90;
+  --z-skip: 100;
+}
+
+/* ==========================================================================
+   2. RESET Y BASE
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--fs-s);
+  line-height: var(--lh-body);
+}
+
+img,
+picture,
+video,
+svg,
+iframe {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: var(--lh-tight);
+}
+
+:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 0.2rem;
+}
+
+/* ==========================================================================
+   3. UTILIDADES
+   ========================================================================== */
+
+.skip-link {
+  position: absolute;
+  inset: var(--space-s) auto auto var(--space-s);
+  z-index: var(--z-skip);
+  padding: var(--space-s) var(--space-m);
+  background: var(--color-pill);
+  color: var(--color-white);
+  border-radius: var(--radius-pill);
+  transform: translateY(-200%);
+  transition: transform var(--duration) var(--ease);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.search__label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.section-title {
+  margin: 0 0 var(--space-l);
+  font-size: var(--fs-xl);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* ==========================================================================
+   4. LAYOUT
+   ========================================================================== */
+
+.main {
+  display: grid;
+  gap: var(--space-xl);
+  padding: 0 0 var(--space-xl);
+}
+
+.main > section,
+.contact {
+  width: min(100% - 2rem, var(--container));
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   5. COMPONENTES GLOBALES
+   ========================================================================== */
+
+/* --- 5.1 Botón píldora (botones del Figma) --- */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-s);
+  min-height: 2.75rem;
+  padding: var(--space-xs) var(--space-l);
+  border: 0.0625rem solid var(--color-text);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-pill);
+  font-family: var(--font-display);
+  font-size: var(--fs-m);
+  line-height: 1;
+  text-decoration: none;
+  transition: transform var(--duration) var(--ease), box-shadow var(--duration) var(--ease);
+}
+
+.pill:hover {
+  transform: translate(0.1rem, 0.1rem);
+  box-shadow: 0.1rem 0.12rem 0 var(--color-shadow);
+}
+
+.pill--dark {
+  background: var(--color-pill);
+  color: var(--color-white);
+}
+
+.pill--light {
+  background: var(--color-band);
+  color: var(--color-text);
+}
+
+.pill--pink,
+.pill--active {
+  background: var(--color-pink);
+  color: var(--color-text);
+}
+
+/* --- 5.2 Botón rectangular (formularios del Figma) --- */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: var(--space-s) var(--space-l);
+  border: 0.0625rem solid var(--color-text);
+  background: var(--color-pill);
+  color: var(--color-white);
+  box-shadow: var(--shadow-pill);
+  font-family: var(--font-display);
+  font-size: var(--fs-m);
+  text-decoration: none;
+  transition: transform var(--duration) var(--ease), box-shadow var(--duration) var(--ease);
+}
+
+.button:hover {
+  transform: translate(0.1rem, 0.1rem);
+  box-shadow: 0.1rem 0.12rem 0 var(--color-shadow);
+}
+
+.button--ghost {
+  background: var(--color-white);
+  color: var(--color-text);
+}
+
+/* --- 5.3 Header --- */
+.header {
+  position: relative;
+  z-index: var(--z-header);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas:
+    "logo brand toggle"
+    "actions actions actions"
+    "utility utility utility"
+    "main main main"
+    "search search search";
+  align-items: center;
+  background: var(--color-header);
+}
+
+.header__logo {
+  grid-area: logo;
+  display: block;
+  width: 4rem;
+  margin: var(--space-s) var(--space-m);
+  border-radius: 50%;
+}
+
+.header__logo-svg {
+  width: 100%;
+  height: auto;
+}
+
+.logo__ring {
+  fill: var(--color-white);
+  stroke: var(--color-pink);
+  stroke-width: 3;
+}
+
+.logo__chain {
+  fill: none;
+  stroke: var(--color-band);
+  stroke-width: 3;
+  stroke-dasharray: 5 3;
+}
+
+.logo__ball--blue {
+  fill: #BAD2EE;
+}
+
+.logo__ball--pink {
+  fill: #F3BBCD;
+}
+
+.logo__thread {
+  fill: none;
+  stroke: var(--color-white);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.logo__thread--pink {
+  stroke: #E093AE;
+}
+
+.logo__text {
+  fill: var(--color-text);
+  font-family: Georgia, serif;
+  font-size: 8px;
+  letter-spacing: 0.15em;
+  text-anchor: middle;
+}
+
+.header__brand {
+  grid-area: brand;
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  line-height: 1;
+  text-align: center;
+}
+
+.header__actions {
+  grid-area: actions;
+  display: flex;
+  justify-content: center;
+  gap: var(--space-m);
+  padding: var(--space-s) var(--space-m);
+  background: var(--color-band);
+}
+
+.cart-toggle__count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.5rem;
+  height: 1.5rem;
+  padding: 0 var(--space-xs);
+  border-radius: var(--radius-pill);
+  background: var(--color-pink);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+}
+
+/* --- 5.4 Navegación --- */
+.nav--utility {
+  grid-area: utility;
+  background: var(--color-header);
+}
+
+.nav--main {
+  grid-area: main;
+  background: var(--color-band);
+}
+
+.nav__list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-m);
+  padding: var(--space-m);
+}
+
+/* --- 5.5 Buscador --- */
+.search {
+  grid-area: search;
+  display: flex;
+  gap: var(--space-s);
+  padding: var(--space-m);
+  background: var(--color-band);
+}
+
+.search__input {
+  flex: 1;
+  min-width: 0;
+  padding: var(--space-s) var(--space-m);
+  border: 0.0625rem solid var(--color-text);
+  border-radius: var(--radius-pill);
+  background: var(--color-white);
+}
+
+/* --- 5.6 Flechas del Figma --- */
+.scroll-down {
+  display: block;
+  width: 3rem;
+  margin: 0 auto;
+}
+
+.scroll-down__arrow,
+.footer__arrow {
+  width: 100%;
+  height: auto;
+  fill: var(--color-arrow);
+}
+
+/* --- 5.7 Footer --- */
+.footer {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-m);
+  padding: var(--space-xl) var(--space-m);
+  background: var(--color-band);
+  text-align: center;
+}
+
+.footer__brand {
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  line-height: 1;
+}
+
+.footer__copy {
+  font-family: var(--font-display);
+  font-size: var(--fs-m);
+}
+
+.footer__top {
+  display: block;
+  width: 2.5rem;
+}
+
+.footer__list {
+  display: grid;
+  gap: var(--space-xs);
+}
+
+.footer__link {
+  font-family: var(--font-display);
+  font-size: var(--fs-m);
+  text-decoration: none;
+}
+
+.footer__link:hover {
+  text-decoration: underline;
+}
+
+.footer__link::before {
+  content: "· ";
+}
+
+/* ==========================================================================
+   6. COMPONENTES
+   ========================================================================== */
+
+/* --- 6.1 Hero con vídeo (Inicio) --- */
+.main > .hero {
+  position: relative;
+  display: grid;
+  width: min(100%, 87.5rem);
+  min-height: clamp(22rem, 60vh, 38rem);
+  overflow: hidden;
+  background: var(--color-text);
+}
+
+.hero__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero__content {
+  position: relative;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: var(--space-m);
+  padding: var(--space-xl) var(--space-m);
+  background: linear-gradient(rgba(31, 27, 46, 0.35), rgba(31, 27, 46, 0.65));
+  color: var(--color-white);
+  text-align: center;
+}
+
+.hero__title {
+  max-width: 20ch;
+  font-size: var(--fs-xxl);
+}
+
+.hero__text {
+  max-width: 40ch;
+  font-size: var(--fs-m);
+}
+
+/* --- 6.2 Banner con imagen (Tienda y Servicio) --- */
+.main > .banner {
+  position: relative;
+  width: min(100% - 2rem, 87.5rem);
+  margin: 0 auto;
+}
+
+.banner__media-img {
+  width: 100%;
+  height: clamp(10rem, 30vw, 22rem);
+  object-fit: cover;
+}
+
+.banner__title {
+  margin: var(--space-l) 0 0;
+  font-size: var(--fs-xxl);
+  text-align: center;
+}
+
+/* ==========================================================================
+   7. PÁGINAS
+   ========================================================================== */
+
+/* ==========================================================================
+   8. ESTADOS
+   ========================================================================== */
+
+/* Página activa en la navegación */
+.pill--active {
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+    transition-duration: 0.01ms;
+  }
+}
+
+/* ==========================================================================
+   9. MEDIA QUERIES
+   ========================================================================== */
+
+/* --- Tablet (≥ 48em / 768 px) --- */
+@media (min-width: 48em) {
+  .header__logo {
+    width: 5rem;
+  }
+
+  .header__brand {
+    font-size: 3rem;
+  }
+
+  .footer {
+    grid-template-columns: repeat(2, 1fr);
+    text-align: left;
+  }
+
+}
+
+/* --- Escritorio (≥ 64em / 1024 px) --- */
+@media (min-width: 64em) {
+  .header {
+    position: sticky;
+    inset: 0 0 auto;
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas:
+      "logo brand utility"
+      "main main actions"
+      "search search search";
+  }
+
+  .header__logo {
+    width: 7rem;
+    margin: var(--space-s) var(--space-xl);
+  }
+
+  .header__brand {
+    font-size: 3.5rem;
+  }
+
+  .nav--utility {
+    padding: 0 var(--space-xl) 0 0;
+  }
+
+  .nav--main {
+    padding: 0 0 0 var(--space-xl);
+  }
+
+  .nav__list {
+    justify-content: flex-start;
+    gap: var(--space-l);
+  }
+
+  .header__actions {
+    align-self: stretch;
+    align-items: center;
+    padding: var(--space-m) var(--space-xl) var(--space-m) var(--space-m);
+  }
+
+  .search {
+    justify-content: flex-end;
+    padding: 0 var(--space-xl) var(--space-m);
+  }
+
+  .search__input {
+    flex: 0 1 24rem;
+  }
+
+  .footer {
+    grid-template-columns: 1fr 1.5fr auto auto auto;
+    align-items: center;
+    padding: var(--space-xl) var(--space-xxl);
+  }
+
+}
