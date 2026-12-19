@@ -16,7 +16,7 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
 | Fase | Rama | Estado |
 |------|------|--------|
 | 0. Gobernanza y estructura del repositorio | `ia/gobernanza` | ✅ |
-| 1. Estructura base de las 5 páginas | `ia/estructura-base` | ⬜ |
+| 1. Estructura base de las 5 páginas | `ia/estructura-base` | ✅ |
 | 2. Maquetación y responsive | `ia/maquetacion-paginas` | ⬜ |
 | 3. Menú móvil, carrusel y tabs | `ia/menu-movil-y-tabs` | ⬜ |
 | 4. Carrito, modales y formularios | `ia/carrito-y-formularios` | ⬜ |
@@ -37,19 +37,19 @@ publicada en GitHub Pages y comparada críticamente con el proyecto manual.
 - ⬜ Conectar con el repositorio de GitHub y hacer el primer `push`.
 
 ## Fase 1 · Estructura — `ia/estructura-base`
-- ⬜ Plantilla común con `<head>` completo: `lang="es"`, charset, viewport, `<title>` único,
+- ✅ Plantilla común con `<head>` completo: `lang="es"`, charset, viewport, `<title>` único,
   `description`, Open Graph y `<script src="js/main.js" defer>`.
-- ⬜ Header global: logotipo SVG, buscador (`type="search"` + `<button>`), navegación (Inicio,
+- ✅ Header global: logotipo SVG, buscador (`type="search"` + `<button>`), navegación (Inicio,
   Tienda, Mi pedido, Servicio, Usuario), Ubicación y botón Carrito con contador.
-- ⬜ Footer global: marca, enlaces (Entérate de nosotros, Seguimiento del pedido, Atención al
+- ✅ Footer global: marca, enlaces (Entérate de nosotros, Seguimiento del pedido, Atención al
   cliente), redes sociales y © 2026 Cadeneta - Todos los derechos reservados.
-- ⬜ Crear `index.html`, `shop.html`, `orders.html`, `service.html`, `account.html` con header,
+- ✅ Crear `index.html`, `shop.html`, `orders.html`, `service.html`, `account.html` con header,
   `<main>` vacío con su `<h1>` y footer.
-- ⬜ `css/style.css` con las 9 secciones comentadas, variables `:root` y reset.
-- ⬜ `js/main.js` con los 4 bloques comentados.
-- ⬜ Optimizar las fotos de producto de `img/_originals/` a `.webp` + `.jpg` (máx. 800 px).
-- ⬜ Alojar Pompiere en `fonts/` (`.woff2`) con `@font-face`.
-- ⬜ Añadir el vídeo del hero (`.webm` + `.mp4`, ya montado en `video/_originals/`) y su póster.
+- ✅ `css/style.css` con las 9 secciones comentadas, variables `:root` y reset.
+- ✅ `js/main.js` con los 4 bloques comentados.
+- ✅ Optimizar las fotos de producto de `img/_originals/` a `.webp` + `.jpg` (máx. 800 px).
+- ✅ Alojar Pompiere en `fonts/` (`.woff2`) con `@font-face`.
+- ✅ Añadir el vídeo del hero (`.webm` + `.mp4`, ya montado en `video/_originals/`) y su póster.
 
 ## Fase 2 · Maquetación — `ia/maquetacion-paginas`
 - ⬜ `index.html`: hero con vídeo y `<h1>`; sección NOVEDADES con 6 tarjetas (`<article>`,
@@ -179,3 +179,4 @@ En el Figma aparece «Valor: $» sin cifra. ✅ Decisión: precios de ejemplo pr
 | 2026-12-19 | `ia/gobernanza` | Claude (Maquetador) | `ia:` añade las capturas del Figma de la PEC 3, extrae las 20 fotos de producto y los 3 banners, y ajusta la paleta y el plan al diseño. |
 | 2026-12-19 | `ia/gobernanza` | Jeidy | Aprueba el plan y decide: Pompiere, vídeo con fotos, «Servicio», bolsos en «Bolsos», precios de ejemplo. |
 | 2026-12-19 | `main` | Claude | `merge:` integra `ia/gobernanza` tras la aprobación. |
+| 2026-12-19 | `ia/estructura-base` | Claude (Maquetador) | 5 páginas con head SEO/OG, header y footer globales, CSS base, JS con 4 bloques, imágenes webp+jpg, vídeo y logo. W3C HTML y CSS: 0 errores. |
