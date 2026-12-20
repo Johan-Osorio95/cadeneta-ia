@@ -9,9 +9,9 @@ PEC 3 y comparada críticamente con el proyecto manual.
 
 | | |
 |---|---|
-| **Web publicada** |  `https://github.com/Johan-Osorio95/cadeneta-ia.git`_ |
-| **Repositorio** |  `https://github.com/Johan-Osorio95/cadeneta-ia.git`_ |
-| **Diseño Figma (PEC 3)** | `https://www.figma.com/design/imBMytLTG3RjlJtIGJ9pIn/Johan-Sebasti%C3%A1n-Rodr%C3%ADguez-Osorio?node-id=20-1284&t=ak7UIe3D0xe5MWsx-1` · _enlace público al archivo de Figma_ |
+| **Web publicada** |  `https://github.com/Johan-Osorio95/cadeneta-ia.git`
+| **Repositorio** |  `https://github.com/Johan-Osorio95/cadeneta-ia.git`
+| **Diseño Figma (PEC 3)** | `https://www.figma.com/design/imBMytLTG3RjlJtIGJ9pIn/Johan-Sebasti%C3%A1n-Rodr%C3%ADguez-Osorio?node-id=20-1284&t=ak7UIe3D0xe5MWsx-1`
 | **Autor** | Johan |
 | **Asignatura** | Diseño Web · Curso 2025/2026 |
 
