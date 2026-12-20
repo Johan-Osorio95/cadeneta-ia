@@ -167,33 +167,34 @@ Capturas de la versión con IA en [`docs/screenshots/`](docs/screenshots/) (escr
 
 ## Comparación con el proyecto manual
 
-> Respuestas personales de la alumna. Rellenar al terminar la Fase 6, apoyándose en las capturas
+> Respuestas personales del alumno. Rellenar al terminar la Fase 6, apoyándose en las capturas
 > de `docs/screenshots/` y en los commits `fix:`.
 
 ### 1. Qué ha sido más rápido con IA
 
-_Completar._
+Ha sido más rápida la estructuración; la hechura de los documentos de gorbernanza; también la hechura de las 5 páginas, y el código de JavaScript también salió bastante rápido.
 
 ### 2. Qué ha sido más difícil de controlar
 
-_Completar._
+Fue más complejo de controlar el diseño del figma, ya que no mantuvo el 100% del diseño original.
 
 ### 3. Qué partes del código he tenido que corregir
 
-_Completar._
+El único cambio que le hice fue cambiar el color del botón "footer__arrow" a "--color-pink" por lo demás que he analizado, no vi cambios necesarios sobre el código.
 
 ### 4. Qué resultado visual es más fiel al diseño de la PEC 3
 
-_Completar._
+ El resultado más fiel a la pec 3 es el proyecto que desarrollé con la IA, el de la página de crochet, tanto en colores y la estructura.
 
 ### 5. Qué he aprendido al comparar ambos procesos
 
-_Completar._
+En cada proceso se aprende puntos diferentes, con el proceso a mano, aprendemos lo más importante, que es conocer el código, tratar de entender como funciona, aprendemos a entender y resolber los errores, de esta manera nos integramos más en la codificación, considero que hacer un proyecto a mano es esencial, así interiorizamos más con la programación web, y no solo web, sino en géneral.
+A diferencia del proceso con la IA, podría decir que nos facilita mucho la elaboración del proyecto, y aquí he aprendido a comunicarme con la IA, para que ella cree la página web con base a mis intereses. 
 
 ---
 
 ## Créditos
 
-- Diseño: Jeidy (PEC 3, Figma).
-- Fotografías de producto: _indicar origen o autoría de las imágenes_.
+- Diseño: Johan (PEC 3, Figma).
+- Fotografías de producto: Las fotografías de producto salieron de internet, no son de mi propiedad, tan solo las utilicé como ejemplos para el proyecto.
 - © 2026 Cadeneta - Todos los derechos reservados.
