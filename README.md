@@ -172,7 +172,7 @@ Capturas de la versión con IA en [`docs/screenshots/`](docs/screenshots/) (escr
 
 ### 1. Qué ha sido más rápido con IA
 
-Ha sido más rápida la estructuración; la hechura de los documentos de gorbernanza; también la hechura de las 5 páginas, y el código de JavaScript también salió bastante rápido.
+Ha sido más rápida la estructuración; la elaboración de los documentos de gobernanza; también el desarrollo de las 5 páginas, y el código de JavaScript también salió bastante rápido.
 
 ### 2. Qué ha sido más difícil de controlar
 
